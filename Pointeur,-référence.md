@@ -33,3 +33,5 @@ int& ref; // Erreur ! Une référence doit être initialisé !
 ```
 
 Une fonction peut donc prendre des références en paramètres. Modifiez un paramètre revient donc a modifier l'objet fourni a la fonction, de la même manière que modifier un pointeur modifie la valeur en mémoire.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
