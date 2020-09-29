@@ -1,0 +1,33 @@
+Un `namespace` désigne un espace de nom. Autrement dit, c'est un regroupement de symbole, que cela soit des classe, des fonctions, ...
+
+Pour déclarer un `namespace` :
+
+```cpp
+namespace uvsq {
+
+ int f();
+
+}
+
+int main()
+{
+ uvsq::f();
+ ...
+}
+```
+Un `namespace` peut être découper en plusieurs fichiers :
+```cpp
+//---utils.hpp
+namespace utils {...}
+
+//---logger.hpp
+namespace utils{...}
+
+//---main.cpp
+#include "utils.hpp"
+#include "logger.hpp"
+
+// ici, le namespace utils est la fusions des namespace de chaque fichier
+```
+
+Il est possible de déclarer des `namespace` dans des `namespace`.
