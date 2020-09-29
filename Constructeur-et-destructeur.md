@@ -1,7 +1,7 @@
 
 ## Constructeur et destructeur
 
-Comme en java, une classes possède un `méthodes` spécial nommé `constructeur`. Le `constructeur` est une fonction qui est automatiquement appelé lorsqu'un objet est instancié, peut importe la manière. 
+Comme en java, une classes possède une `méthode` spécial nommé `constructeur`. Le `constructeur` est une fonction qui est automatiquement appelé lorsqu'un objet est instancié, peut importe la manière. 
 
 ```cpp
 class maClasse {
