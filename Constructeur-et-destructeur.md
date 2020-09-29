@@ -38,7 +38,7 @@ Elle prend la forme :
 ```cpp
 class maClasse {
 private:
- int x, y;
+ int m_x, m_y;
 public:
  maClasse() : x(0), y(0) {...};
 };
