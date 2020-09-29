@@ -1,4 +1,3 @@
-# Surcharge de fonction
 
 En c++, il est possible que plusieurs fonctions aient le même nom, a conditions que leur paramètres soient différents. Il est donc possible de faire:
 ```cpp
