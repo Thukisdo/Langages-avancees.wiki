@@ -34,6 +34,6 @@ De plus, une référence ne peut pas être vide
 int& ref; // Erreur ! Une référence doit être initialisé !
 ```
 
-Une fonction peut donc prendre des références en paramètres. Modifiez un paramètre revient donc a modifier l'objet fourni a la fonction, de la même manière que modifier un pointeur modifie la valeur en mémoire.
+De la même manière qu'une fonction peut recevoir un pointeur, elle peut recevoir des référence.
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
