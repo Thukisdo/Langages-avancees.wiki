@@ -1,6 +1,7 @@
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
 [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
+[Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
 
 [Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
