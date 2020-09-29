@@ -1,4 +1,3 @@
-## Librairie Standard
 
 En C, on utilisait le header `<stdlib.h>` et `<stdio.h>`. C'est ce qu'on appelle la librairie standard. Le c++ possède sa propre librairie standard, et on inclura en général le header `<iostream>`. C'est dans ce header que sont définis `std::cout` et `std::cin`
 
