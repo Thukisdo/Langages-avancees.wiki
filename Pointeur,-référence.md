@@ -1,5 +1,4 @@
 
-## Pointeur, Reference
 
 Les pointeurs font leur retour en c++, sous la même forme qu'en C.
 ```cpp
