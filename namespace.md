@@ -31,3 +31,5 @@ namespace utils{...}
 ```
 
 Il est possible de déclarer des `namespace` dans des `namespace`.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
