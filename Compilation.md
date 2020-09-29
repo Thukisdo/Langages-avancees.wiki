@@ -8,9 +8,11 @@ De plus, on utilisera les extentions `.cpp` ou `.cc`, et `.hpp` ou `.hh`
 
 ```bash
 g++ main.cpp -o main
-
+```
+```bash
 g++ main.cpp maClasse.cpp -o main
-
+```
+```bash
 g++ -c maClasse.cpp -o maClasse.o
 g++ main.cpp maClasse.o -o maClasse.o
 ```
