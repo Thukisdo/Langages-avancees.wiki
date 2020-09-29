@@ -1,5 +1,9 @@
 ## Compilation
 
-La compilation est identique qu'en C, mais on utilisera un compilateur c++ (comme g++ par exemple). De plus, on utilisera les extentions .cpp ou .cc, et .hpp ou .hh
+**La compilation est identique qu'en C**, mais on utilisera un compilateur c++ (comme `g++` par exemple). 
 
-.cpp et .cc sont strictement identiques, ce n'est qu'une questions de norme. Votre programme compilera peut importe lequel vous choisissez.
+De plus, on utilisera les extentions `.cpp` ou `.cc`, et `.hpp` ou `.hh`
+
+`.cpp` et `.cc` sont strictement identiques, ce n'est qu'une questions de norme. Votre programme compilera peut importe lequel vous choisissez.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
