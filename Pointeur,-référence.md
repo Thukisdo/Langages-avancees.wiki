@@ -15,7 +15,8 @@ int* b = &a;
 int& c = a;
 
 std::cout << "a :" << a << " b :" << *b << " c : " << c << std::endl;
-// Vous pouvez voir qu'on peut directement écrire 'c', contrairement a 'b' ou il faut écrire *b pour accéder a la valeur
+// Vous pouvez voir qu'on peut directement écrire 'c'
+//contrairement a 'b' ou il faut écrire *b pour accéder a la valeur
 // Modifier 'c' revient a modifier 'a'
 ```
 Grosse différence cependant, les référence ne peuvent pas être **réassigné**
@@ -24,8 +25,9 @@ int a = 5, b = 10;
 int* ptr = &a;
 int& ref = a;
 
-ptr = &b; // Désormais, 'ptr' pointe sur 'b'
-ref = b; // strictement équivalent a 'a = b', donc on modifie l'objet référencé mais on ne peut pas déplacer la référence 
+ptr = &b;// Désormais, 'ptr' pointe sur 'b'
+ref = b; // strictement équivalent a 'a = b'
+         // donc on modifie l'objet référencé mais on ne peut pas déplacer la référence 
 ```
 De plus, une référence ne peut pas être vide
 ```cpp
