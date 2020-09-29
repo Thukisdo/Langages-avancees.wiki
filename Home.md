@@ -10,12 +10,6 @@ Avant toute chose, je tient a préciser que je ne me contenterai pas uniquement 
 
 Vous trouverez ici une cheatsheet du c++, des choses que je pense vous seront utile par la suite.
 
-## Compilation
-
-La compilation est identique qu'en C, mais on utilisera un compilateur c++ (comme g++ par exemple). De plus, on utilisera les extentions .cpp ou .cc, et .hpp ou .hh
-
-.cpp et .cc sont strictement identiques, ce n'est qu'une questions de norme. Votre programme compilera peut importe lequel vous choisissez.
-
 ## Librairie Standard
 
 En C, on utilisait le header `<stdlib.h>` et `<stdio.h>`. C'est ce qu'on appelle la librairie standard. Le c++ possède sa propre librairie standard, et on inclura en général le header `<iostream>`. C'est dans ce header que sont définis les fonctions `std::cout` et `std::cin`
