@@ -8,7 +8,7 @@ Si vous trouvez des choses étranges ou que vous ne comprenez pas, que vous avez
 
 Avant toute chose, je tient a préciser que je ne me contenterai pas uniquement des notions vue en cours, et que j'essayerais d'utiliser le c++ tel que je le ferait personnellement.
 
-Vous trouverez ici une cheatsheet du c++, des choses que je pense vous seront utile par la suite.
+Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront utile par la suite.
 
 # Sommaire 
 
