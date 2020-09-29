@@ -8,7 +8,8 @@ namespace uvsq {
  int f();
 
 }
-
+```
+```cpp
 int main()
 {
  uvsq::f();
