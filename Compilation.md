@@ -1,0 +1,5 @@
+## Compilation
+
+La compilation est identique qu'en C, mais on utilisera un compilateur c++ (comme g++ par exemple). De plus, on utilisera les extentions .cpp ou .cc, et .hpp ou .hh
+
+.cpp et .cc sont strictement identiques, ce n'est qu'une questions de norme. Votre programme compilera peut importe lequel vous choisissez.
