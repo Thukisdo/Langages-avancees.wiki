@@ -16,6 +16,8 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
 
+[Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
+
 [Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
 [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
