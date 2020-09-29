@@ -26,3 +26,5 @@ public:
 ```
 
 Les `structure` peuvent également avoir des `méthodes`.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
