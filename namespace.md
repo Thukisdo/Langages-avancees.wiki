@@ -33,7 +33,7 @@ namespace utils{...}
 // ici, le namespace utils est la fusions des namespace de chaque fichier
 ```
 
-Il est possible de déclarer des `namespace` dans des `namespace`. C'est le cas de <chrono>
+Il est possible de déclarer des `namespace` dans des `namespace`. C'est le cas de \<chrono\>
 ```cpp
 std::chrono::high_resolution_clock::now();
 ```
