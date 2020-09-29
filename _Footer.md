@@ -1,1 +1,1 @@
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/compilation)
