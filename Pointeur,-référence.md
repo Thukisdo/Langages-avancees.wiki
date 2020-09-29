@@ -34,6 +34,6 @@ De plus, une référence ne peut pas être vide
 int& ref; // Erreur ! Une référence doit être initialisé !
 ```
 
-De la même manière qu'une fonction peut recevoir un pointeur, elle peut recevoir des référence.
+De la même manière qu'une fonction peut recevoir un pointeur, elle peut recevoir des références.
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
