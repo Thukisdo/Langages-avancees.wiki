@@ -30,6 +30,12 @@ public:
 ```
 Le destructeur est nécessairement public (sauf si la classe n'est jamais instancier) est possède la signature `~nomDeClasse()`. On se sert du destructeur pour désallouer la mémoire, ou fermez des fichiers ouvert par exemple. Attention, si le programme crash, il n'est pas certain que les objets soient détruits.
 
+Je n'ai pas encore parlé des liste d'initialisation : il s'agit de suivre le constructeur d'une liste qui va initialiser ses membres. 
+
+Elle prend la forme : `maClasse(int valeur, char c) : monEntier(valeur), monChar(c) {...};`. 
+
+Il est recommandé d'utiliser une telle forme le plus souvent possible, c'est plus optimisé que d'initialiser les membres dans le corps du constructeur.
+
 **Notion importante : votre compilateur va automatiquement créer un constructeur et un destructeur si vous ne le faite pas.**
 
 Cependant, vous pouvez faire en sorte que cela n'arrive pas
