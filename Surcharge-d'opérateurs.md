@@ -27,11 +27,8 @@ class maClasse {
 private:
   int m_a;
 public:
-  // Ici, on surcharge les constructeurs
-  maClasse() : m_a(0) {}; // On utilise ici une liste d'initialisation
   maClasse(int a) : m_a(a) {};
  
-  // On surcharge l'opérateur +
   maClasse operator+(maClasse val)
   {
     return maClasse(val.m_a + m_a);
