@@ -15,3 +15,5 @@ int main()
 }
 ```
 On appelle ce processus, la `surcharge` de fonctions.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
