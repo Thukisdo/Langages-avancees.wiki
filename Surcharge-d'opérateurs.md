@@ -1,5 +1,4 @@
 
-## Surcharge d'opérateurs
 
 De la même manière qu'on peut surcharger une fonction, on peut surcharger des `méthodes`, notamment les `constructeurs` :
 ```cpp
