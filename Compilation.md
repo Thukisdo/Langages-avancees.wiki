@@ -1,4 +1,3 @@
-## Compilation
 
 **La compilation est identique qu'en C**, mais on utilisera un compilateur c++ (comme `g++` par exemple). 
 
