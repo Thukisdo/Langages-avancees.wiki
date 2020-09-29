@@ -20,10 +20,12 @@ Un `namespace` peut être découper en plusieurs fichiers :
 ```cpp
 //---utils.hpp
 namespace utils {...}
-
+```
+```cpp
 //---logger.hpp
 namespace utils{...}
-
+```
+```cpp
 //---main.cpp
 #include "utils.hpp"
 #include "logger.hpp"
