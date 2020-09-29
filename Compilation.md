@@ -8,6 +8,7 @@ De plus, on utilisera les extentions `.cpp` ou `.cc`, et `.hpp` ou `.hh`
 
 ```bash
 g++ main.cpp -o main
+
 g++ main.cpp maClasse.cpp -o main
 
 g++ -c maClasse.cpp -o maClasse.o
