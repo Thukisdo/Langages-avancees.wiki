@@ -1,4 +1,5 @@
-# Bienvenue sur ma correction des TD d'IN509
+# Le c++ en bref
+
 Les corrections présentées ici sont réalisées par moi même et ne remplacent pas celle fournit par les profs.
 
 Si vous trouvez des choses étranges ou que vous ne comprenez pas, que vous avez des questions ou vous voulez participez au corrections, vous pouvez me contactez sur discord : **Thukisdo#5080** ou bien m'envoyez un mail a mathys.jam@ens.uvsq.fr
