@@ -8,7 +8,7 @@ class maClasse {
 
 struct maStruct {
 ...
-}
+};
 ```
 Contrairement au C, on peut directement utiliser `maStruct` au lieu de `struct maStruct`.
 
