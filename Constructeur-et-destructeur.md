@@ -32,7 +32,7 @@ Le destructeur est nécessairement public (sauf si la classe n'est jamais instan
 
 Je n'ai pas encore parlé des liste d'initialisation : il s'agit de suivre le constructeur d'une liste qui va initialiser ses membres. 
 
-Elle prend la forme : `maClasse(int valeur, char c) : monEntier(valeur), monChar(c) {...};`. 
+Elle prend la forme : `maClasse() : a(0), b(0) {...};`. 
 
 Il est recommandé d'utiliser une telle forme le plus souvent possible, c'est plus optimisé que d'initialiser les membres dans le corps du constructeur.
 
