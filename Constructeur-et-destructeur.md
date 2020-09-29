@@ -63,4 +63,5 @@ Cela ne veut pas dire qu'il pourra le faire dans tous les cas, ni qu'il le fera.
 
 On reverra certaines de ces fonctions plus tard.
 
-    **[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)**
+
+**[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)**
