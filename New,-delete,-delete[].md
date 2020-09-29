@@ -8,3 +8,5 @@ int* tableau = new int[500];
 delete[] tableau;
 ```
 En c++, il n'existe pas de fonction `realloc`
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
