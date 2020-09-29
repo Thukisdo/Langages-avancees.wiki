@@ -14,7 +14,7 @@ int a = 5;
 int* b = &a;
 int& c = a;
 
-std::cout << "a :" << a << " b :" << *b << " c : " << c << std::endl;
+std::cout << a << *b << c << std::endl;
 // Vous pouvez voir qu'on peut directement écrire 'c'
 // contrairement a 'b' ou il faut écrire *b pour accéder a la valeur
 // Modifier 'c' revient a modifier 'a'
