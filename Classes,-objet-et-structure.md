@@ -1,5 +1,5 @@
 
-Le c++ combine a la fois les `structure` du C, ainsi que la notion de `classe`. En réalité, les deux ont un fonctionnement strictement identique, a une différence prés : Dans une classe, tout les `membres` sont `private` par défaut. Dans une `structure`, tout les `membre` sont `public` par défaut.
+Le c++ combine a la fois les `structure` du C, ainsi que la notion de `classe`. En réalité, les deux ont un fonctionnement strictement identique, a une différence prés : Dans une classe, tout les `membres` sont `private` par défaut. Dans une `structure`, tout les `membres` sont `public` par défaut.
 
 ```cpp
 class maClasse {
