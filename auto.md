@@ -29,4 +29,4 @@ auto a = 255; // a est il un short ? un unsigned short ?
 auto Thukisdo = "bg"; // Thukisdo est-il un std::string ? une Personne ?
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
