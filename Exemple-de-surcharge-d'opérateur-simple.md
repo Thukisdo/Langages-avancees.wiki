@@ -20,10 +20,10 @@ public:
   Fraction& operator=(Fraction const& val); // Assignation de copie
 
   // Exemple d'opérateur
-  Fraction& operator*(Fraction const& val);
-  Fraction& operator/(Fraction const& val);
-  Fraction& operator+(Fraction const& val);
-  Fraction& operator-(Fraction const& val);
+  Fraction operator*(Fraction const& val);
+  Fraction operator/(Fraction const& val);
+  Fraction operator+(Fraction const& val);
+  Fraction operator-(Fraction const& val);
 
   // Fonction utilitaire
   void afficher() const;
@@ -62,7 +62,7 @@ Fraction& Fraction::Fraction operator=(Fraction const& val)
 ```
 ## Addition
 ```cpp
-Fraction& Fraction::operator+(Fraction const& val)
+Fraction Fraction::operator+(Fraction const& val)
 {
   Fraction resultat;
   if (val.diviseur != m_diviseur)
@@ -80,7 +80,7 @@ Fraction& Fraction::operator+(Fraction const& val)
 
 ## Soustraction
 ```cpp
-Fraction& Fraction::operator-(Fraction const& val)
+Fraction Fraction::operator-(Fraction const& val)
 {
   // on peut réutiliser l'opérateur +
   return (*this) + Fraction(-val.m_dividende, val.m_diviseur);
@@ -89,7 +89,7 @@ Fraction& Fraction::operator-(Fraction const& val)
 
 ## Multiplication
 ```cpp
-Fraction& operator*(Fraction const& val)
+Fraction operator*(Fraction const& val)
 {
   return Fraction(val.m_dividende * m_dividende, val.m_diviseur * m_diviseur);
 }
@@ -102,3 +102,12 @@ Fraction& operator/(Fraction const& val)
 return (*this) * Fraction(val.m_diviseur, val.m_dividende);
 }
 ```
+
+## Affichage
+```cpp
+void Fraction::afficher()
+{
+  std::cout << dividende << "/" << diviseur;
+}
+```
+
