@@ -1,6 +1,6 @@
 [Accueil](https://github.com/Thukisdo/Langages-avancees/wiki)
 
-## Base
+## Basique 1)
 
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
@@ -12,9 +12,13 @@
 
 [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
 
-[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+## Mot clé
 
-[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+[const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+
+[static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+
+[auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
 ## Basique - Objet
 
