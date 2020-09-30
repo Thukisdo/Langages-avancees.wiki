@@ -1,5 +1,5 @@
 
-En dehors des classes, le mot clé `static` a la même signification qu'en C
+En dehors des classes, le mot clé `static` a la même signification qu'en C.
 
 Dans une classe, il fonctionne comme en java, il indique qu'un `membre` de la `classe` appartient a la `classe` en soit, et non pas a un `objet` en particulier
 
