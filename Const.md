@@ -74,7 +74,7 @@ const maClasse test;
 
 test.ajouter(); // Erreur ! test est déclarer `const` mais ajouter n'est pas `const`
 test.afficher(); // Erreur ! test est déclarer `const` mais afficher n'est pas `const`
-test.afficherConst(): // Pas d'erreur
+test.afficherConst(); // Pas d'erreur
 ```
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
