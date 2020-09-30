@@ -36,14 +36,6 @@
 
 [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
 
-## Mot clé
-
-[Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
-
-[Static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
-
-[auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
-
 ## Avancé - Mémoire
 
 [Pointeur intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
