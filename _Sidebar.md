@@ -19,3 +19,5 @@
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
 [Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+
+[Static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
