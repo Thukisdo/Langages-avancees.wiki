@@ -18,7 +18,8 @@ int a = 5, b = 5;
 a = a + b;
 
 maClasse c, d;
-c = c + d; // Ici, on utilise la surcharge de l'opérateur +
+c = c + d; // Ici, on utilise la surcharge de l'opérateur + et de l'opérateur =
+c += d; // Ici, on utilise la surcharge de l'opérateur +=
 ```
 
 Voici comment implémenter de telle fonctions :
