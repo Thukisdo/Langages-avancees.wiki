@@ -15,7 +15,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 ## Basique
 
-### Notion de base
+> ### Notion de base
 
 
 1. [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
@@ -30,7 +30,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 6. [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
-### Mot clé
+> ### Mot clé
 
 1. [const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
 
@@ -38,7 +38,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 3. [auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
-### Objet
+> ### Objet
 
 1. [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
@@ -48,13 +48,13 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 ## Intermédiaire
 
-### Notion de base
+> ### Notion de base
 
 1. [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
 2. [Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
-### Objet
+> ### Objet
 
 3. [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
