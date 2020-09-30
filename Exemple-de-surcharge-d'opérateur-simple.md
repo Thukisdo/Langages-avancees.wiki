@@ -1,4 +1,4 @@
-Une excellente pratique est de déclarer manuellement 6 fonction a chaque fois que l'on créer une classe. Je vais présenter une implémentation basique de 4 de ces fonction. Les deux dernières font appel a la sémantique de mouvement et seront traités dans une autre section.
+Une excellente pratique est de déclarer manuellement 6 fonction particulière a chaque fois que l'on créer une classe. Je vais présenter une implémentation basique de 4 de ces fonction. Les deux dernières font appel a la sémantique de mouvement et seront traités dans une autre section.
 
 Nous allons réaliser une `classe Fraction`
 
