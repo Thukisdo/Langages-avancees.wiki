@@ -22,6 +22,8 @@
 
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
+[Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
+
 ## Mot clé
 
 [Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
