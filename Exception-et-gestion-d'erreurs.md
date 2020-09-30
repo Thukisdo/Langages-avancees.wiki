@@ -22,7 +22,6 @@ try {
 
 Il existe certaines `exception` prédéfinis dans la `librairie standard`. C'est le cas de std::exception, std::runtime_error, std::invalid_argument etc...
 
-![Exemple d'exceptions](https://www.tutorialspoint.com/cplusplus/images/cpp_exceptions.jpg)
 
 Cependant, vous pouvez définir vos propres exception en créant une classe héritant de std::exception
 
