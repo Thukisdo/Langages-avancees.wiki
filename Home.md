@@ -13,6 +13,8 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 # Sommaire 
 
+## Basique
+
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
 [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
@@ -25,11 +27,18 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
+
+***
+
+## Objet
+
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
 [Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
+
+## Mot clé
 
 [const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
 
