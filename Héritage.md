@@ -1,0 +1,54 @@
+
+
+De la même manière qu'en java, une classe peut hériter d'une autre
+
+```cpp
+class maPersonne {
+...
+};
+
+class monEtudiant : public maClasse 
+{...};
+```
+
+Contrairement au java, le c++ supporte l'héritage multiple
+
+```cpp
+class maPersonne {...};
+class monCheval {...};
+
+class monEtudiant : public maClasse, public monCheval 
+{...};
+```
+
+Il est nécessaire d'indiquer si la classe mère est `private` ou `public`. Si la classe est `private`, alors ses méthode ne seront pas accessible de puis l'extérieur de la classe fille.
+
+`protected` signifie qu'un `membre` est privé, mais reste accessible au `sous-classes`
+
+```cpp
+class maPersonne {
+private:
+  int variable_privé;
+protected:
+  int variable_protected;
+public:
+  int variable_public;
+};
+
+class monEtudiant : private maPersonne {
+public:
+  void f()
+  {
+    variable_privé = 5; // Erreur ! `variable_privé` n'est pas acessible depuis `monEtudiant`
+    variable_protected = 5;
+    variable_public = 5;
+  }
+};
+
+class maPersonne foo;
+foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
+
+class monEtudiant Thukisdo;
+
+Thukisdo.variable_public = 5; // Erreur ! la classe `maPersonne` est declaré privé dans `monEtudiant`
+```
