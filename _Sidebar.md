@@ -32,4 +32,4 @@
 
 ## Avancé - Mémoire
 
-[Pointeur intélligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
+[Pointeur intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
