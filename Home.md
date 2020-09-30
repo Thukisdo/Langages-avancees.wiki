@@ -13,7 +13,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 # Sommaire 
 
-## Basique
+## Notions basique
 
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
@@ -30,7 +30,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 ***
 
-## Objet
+## Notion Objet basique
 
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
