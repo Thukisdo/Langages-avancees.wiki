@@ -11,6 +11,8 @@ Avant toute chose, je tient a préciser que je ne me contenterai pas uniquement 
 
 Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront utile par la suite.
 
+### **Work in progress**
+
 # Sommaire 
 
 ## Basique
