@@ -12,6 +12,8 @@
 
 [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
 
+[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+
 ## Mot clé
 
 [const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
@@ -29,8 +31,6 @@
 [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
 
 ## Intermédiaire
-
-[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
 [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
