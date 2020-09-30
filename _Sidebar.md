@@ -16,6 +16,6 @@
 
 [Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
-[Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
-
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
+
+[Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
