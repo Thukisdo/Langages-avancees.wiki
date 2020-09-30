@@ -26,3 +26,5 @@ f(5, "a"); // Erreur ! Aucun `template` valide trouvé : pas d'opérateur '+' en
 ```
 
 Le compilateur va effectuer de la `déduction de type`. Cette notion sera très importante plus tard.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
