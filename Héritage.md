@@ -7,7 +7,7 @@ class maPersonne {
 ...
 };
 
-class monEtudiant : public maClasse 
+class monEtudiant : public maPersonne
 {...};
 ```
 
