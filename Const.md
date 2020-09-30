@@ -64,7 +64,7 @@ public:
     return a;
   }
   void afficher() {std::cout << a;}
-  void afficherConst() const 
+  void afficherConst() const // <--------- Juste ici !
   {
     std::cout << a;
   }
