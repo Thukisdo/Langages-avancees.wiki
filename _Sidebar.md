@@ -29,3 +29,7 @@
 [Const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
 
 [Static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+
+## Avancé - Mémoire
+
+[Pointeur intélligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
