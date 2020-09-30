@@ -77,15 +77,28 @@ Fraction& Fraction::operator+(Fraction const& val)
   return resultat;
 }
 ```
+
+## Soustraction
+```cpp
+Fraction& Fraction::operator-(Fraction const& val)
+{
+  // on peut réutiliser l'opérateur +
+  return (*this) - Fraction(-val.m_dividende, -val.m_diviseur);
+}
+```
+
 ## Multiplication
+```cpp
 Fraction& operator*(Fraction const& val)
 {
   return Fraction(val.m_dividende * m_dividende, val.m_diviseur * m_diviseur);
 }
-
+```
 ## Division
+```cpp
 Fraction& operator/(Fraction const& val)
 {
 // Revient a multiplier par l'inverse
 return (*this) * Fraction(val.m_diviseur, val.m_dividende);
 }
+```
