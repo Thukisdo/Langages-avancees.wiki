@@ -3,9 +3,8 @@
 De la même manière qu'en java, une classe peut hériter d'une autre
 
 ```cpp
-class maPersonne {
-...
-};
+class maPersonne 
+{...};
 
 class monEtudiant : public maPersonne
 {...};
