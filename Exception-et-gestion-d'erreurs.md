@@ -28,3 +28,5 @@ Cependant, vous pouvez définir vos propres exception en créant une classe hér
 ```cpp
 class monException : std::exception {...};
 ```
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
