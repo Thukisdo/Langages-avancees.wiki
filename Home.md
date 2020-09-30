@@ -29,8 +29,6 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
-***
-
 ## Basique - objet
 
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
