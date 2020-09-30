@@ -20,7 +20,7 @@ public:
 
 Ici, le `constructeur` prend en paramètres deux entier pour initialiser ses `attributs` `x` et `y`.
 
-Contrairement au java, les classes ont aussi ce qu'on appelle un `destructeur`. C'est l'opposé du constructeur, c'est une méthode qui est automatiquement appelé lorsque l'objet va être supprimé de la mémoire, que sa soit par `delete` ou tout simplement une sortie de bloc.
+Contrairement au java, les classes ont aussi ce qu'on appelle un `destructeur`. C'est l'opposé du constructeur, c'est une méthode qui est automatiquement appelé lorsque l'objet va être supprimé de la mémoire, que ça soit par `delete` ou tout simplement une sortie de bloc.
 
 ```cpp
 class maClasse {
