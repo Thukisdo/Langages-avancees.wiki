@@ -48,9 +48,13 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 ## Intermédiaire
 
+### Notion de base
+
 1. [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
 2. [Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
+
+### Objet
 
 3. [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
