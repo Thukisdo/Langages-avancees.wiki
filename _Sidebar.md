@@ -1,6 +1,6 @@
 [Accueil](https://github.com/Thukisdo/Langages-avancees/wiki)
 
-## Basique 1)
+## Basique
 
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
@@ -20,21 +20,23 @@
 
 [auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
-## Basique 2)
-
-[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
-
-[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
-
 ## Basique - Objet
 
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
 [Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
-[Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
-
 [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
+
+## Intermédiaire
+
+[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+
+[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+
+[Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
+
+[Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
 ## Avancé - Mémoire
 
