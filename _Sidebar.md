@@ -14,7 +14,7 @@
 
 [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
-## Objet
+## Basique - Objet
 
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
