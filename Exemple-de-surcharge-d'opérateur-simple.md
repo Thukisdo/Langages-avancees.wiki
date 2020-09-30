@@ -83,7 +83,7 @@ Fraction& Fraction::operator+(Fraction const& val)
 Fraction& Fraction::operator-(Fraction const& val)
 {
   // on peut réutiliser l'opérateur +
-  return (*this) + Fraction(-val.m_dividende, -val.m_diviseur);
+  return (*this) + Fraction(-val.m_dividende, val.m_diviseur);
 }
 ```
 
