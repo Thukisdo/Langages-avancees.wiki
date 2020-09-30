@@ -35,3 +35,5 @@ public:
   }
 }
 ```
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
