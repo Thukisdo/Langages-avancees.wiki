@@ -14,6 +14,8 @@
 
 [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
+[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+
 ## Basique - Objet
 
 [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
