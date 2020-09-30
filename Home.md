@@ -58,6 +58,8 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 3. [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
+* [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
+
 ## Avancé - Mémoire
 
 [Pointeur intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
