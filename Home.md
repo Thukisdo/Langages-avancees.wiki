@@ -46,3 +46,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
 
+## Avancé - Mémoire
+
+[Pointeur intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
+
