@@ -1,5 +1,5 @@
 
-Comme en java, le c++ possède les mots blocs `try catch`, les `throw` et les `exception`.
+Comme en java, le c++ possède les blocs `try catch`, les `throw` et les `exception`.
 
 Je ne reviendrais pas sur la gestion d'erreur en soit, uniquement sur la syntax :
 
