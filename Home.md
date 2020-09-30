@@ -13,7 +13,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 # Sommaire 
 
-## Basique
+## Basique 1)
 
 [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
@@ -24,6 +24,16 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 [Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
 [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
+
+## Mot clé
+
+[const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+
+[static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+
+[auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
+
+## Basique 2)
 
 [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
@@ -38,14 +48,6 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
 [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
-
-## Mot clé
-
-[const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
-
-[static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
-
-[auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
 ## Avancé - Mémoire
 
