@@ -30,7 +30,7 @@ private:
 public:
   maClasse(int a) : m_a(a) {};
  
-  maClasse operator+(maClasse val)
+  maClasse operator+(maClasse const& val)
   {
     return maClasse(val.m_a + m_a);
   }
