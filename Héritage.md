@@ -44,7 +44,8 @@ public:
     variable_public = 5;
   }
 };
-
+```
+```cpp
 class maPersonne foo;
 foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
 
