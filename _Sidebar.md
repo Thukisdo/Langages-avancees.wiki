@@ -1,8 +1,8 @@
-[Accueil](https://github.com/Thukisdo/Langages-avancees/wiki)
+### [Accueil](https://github.com/Thukisdo/Langages-avancees/wiki)
 
 ## Basique
 
-### Notion de base
+> ### Notion de base
 
 
 1. [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
@@ -17,7 +17,7 @@
 
 6. [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
-### Mot clé
+> ### Mot clé
 
 1. [const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
 
@@ -25,7 +25,7 @@
 
 3. [auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
-### Objet
+> ### Objet
 
 1. [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
