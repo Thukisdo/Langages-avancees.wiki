@@ -31,3 +31,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
+[const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+
+[static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+
