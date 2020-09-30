@@ -27,6 +27,7 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
+[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
 ***
 
