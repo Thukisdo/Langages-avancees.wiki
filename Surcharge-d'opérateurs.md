@@ -35,6 +35,6 @@ public:
   }
 }
 ```
-> [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
+> [Exemple complet](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
