@@ -15,41 +15,44 @@ Vous trouverez ici une cheatsheet du c++, des choses que je pense, vous seront u
 
 ## Basique
 
-[Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
+### Notion de base
 
-[Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
 
-[Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
+1. [Compilation](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
 
-[Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
+2. [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
 
-[New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
+3. [Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
 
-[Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+4. [Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
-## Mot clé
+5. [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
 
-[const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+6. [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
-[static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+### Mot clé
 
-[auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
+1. [const](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
 
-## Basique - Objet
+2. [static](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
 
-[Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
+3. [auto](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
 
-[Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
+### Objet
 
-[Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
+1. [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
+
+2. [Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
+
+3. [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
 
 ## Intermédiaire
 
-[Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+1. [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
-[Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
+2. [Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
-[Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
+3. [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 
 ## Avancé - Mémoire
 
