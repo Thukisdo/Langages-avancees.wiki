@@ -53,4 +53,4 @@ class monEtudiant Thukisdo;
 Thukisdo.variable_public = 5; // Erreur ! la classe `maPersonne` est declaré privé dans `monEtudiant`
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
