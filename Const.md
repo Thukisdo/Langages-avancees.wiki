@@ -37,7 +37,7 @@ int * const ptr2 = &b; // Pointeur constant sur une variable, ptr ne peut pas ê
 
 ***
 
-- il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres :
+- Il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres :
 
 ```cpp
 int f(int const val)
@@ -51,7 +51,7 @@ f(a); // on voit ici que notre variable est automatiquement convertie vers `cons
 
 ***
 
-- il peut indiquer qu'une méthode ne modifie pas son objet :
+- Il peut indiquer qu'une méthode ne modifie pas son objet :
 
 ```cpp
 maClasse {
