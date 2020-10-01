@@ -9,7 +9,7 @@
 
 2. [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
 
-3. [Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
+3. [namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
 
 4. [Pointeur, Référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
