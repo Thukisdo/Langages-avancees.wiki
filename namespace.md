@@ -16,7 +16,7 @@ int main()
  ...
 }
 ```
-Un `namespace` peut être découper en plusieurs fichiers :
+Un `namespace` peut être découpé en plusieurs fichiers :
 ```cpp
 //---utils.hpp
 namespace utils {...}
@@ -30,7 +30,7 @@ namespace utils{...}
 #include "utils.hpp"
 #include "logger.hpp"
 
-// ici, le namespace utils est la fusions des namespace de chaque fichier
+// ici, le namespace utils est la fusion des namespace de chaque fichier
 ```
 
 Il est possible de déclarer des `namespace` dans des `namespace`. C'est le cas de \<chrono\>
