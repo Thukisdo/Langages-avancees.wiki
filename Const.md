@@ -31,7 +31,7 @@ const int& ref = a;
 int const& ref2 = a; // identique
 
 int const * ptr = &b; // Pointeur sur une variable constante, ptr peut être modifié mais pas *ptr
-int * const ptr2 = &b; // Pointeur constant sur une variable, ptr ne peut pas être modifié mais *ptr oui
+int * const ptr2 = &b; // Pointeur constant sur une variable, ptr2 ne peut pas être modifié mais *ptr2 oui
 ```
 
 
