@@ -8,7 +8,7 @@ On retrouve les mots clés `const` ainsi que `static`.
 ***
 
 
-- il peut indiquer qu'une variable est `constante` et ne peut pas être modifier après avoir été assigné
+- Il peut indiquer qu'une variable est `constante` et ne peut pas être modifiée après avoir été assignée :
 
 ```cpp
 int a = 5;
