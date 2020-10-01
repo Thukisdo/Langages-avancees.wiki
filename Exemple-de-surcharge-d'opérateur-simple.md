@@ -1,6 +1,6 @@
-Une excellente pratique est de déclarer manuellement 6 fonction particulière a chaque fois que l'on créer une classe. Je vais présenter une implémentation basique de 4 de ces fonction. Les deux dernières font appel a la sémantique de mouvement et seront traités dans une autre section.
+Une excellente pratique est de déclarer manuellement 6 fonctions particulières à chaque fois que l'on crée une classe. Je vais présenter une implémentation basique de 4 de ces fonctions. Les deux dernières font appel à la sémantique de mouvement et seront traitées dans une autre section.
 
-Nous allons réaliser une `classe Fraction`
+Nous allons réaliser une `classe Fraction` :
 
 ```cpp
 // Fraction.hpp
@@ -45,9 +45,9 @@ Fraction::~Fraction()
 ```
 ## Constructeur de copie
 
-Le constructeur de copie est une méthode très importante, elle peut être appelé dans un return de fonction par exemple. Même chose pour l'assignation de copie.
+Le constructeur de copie est une méthode très importante, elle peut être appelée dans un return de fonction par exemple. Même chose pour l'assignation de copie.
 
-Ici, nous allons économisez du code en fusionnant les deux
+Ici, nous allons économiser du code en fusionnant les deux
 ```cpp
 // Fraction.cpp
 Fraction::Fraction(Fraction const& val)
@@ -98,7 +98,7 @@ Fraction operator*(Fraction const& val)
 ```cpp
 Fraction& operator/(Fraction const& val)
 {
-// Revient a multiplier par l'inverse
+// Revient à multiplier par l'inverse
 return (*this) * Fraction(val.m_diviseur, val.m_dividende);
 }
 ```
