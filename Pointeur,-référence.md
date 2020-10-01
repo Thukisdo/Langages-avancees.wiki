@@ -5,7 +5,7 @@ Les pointeurs font leur retour en c++, sous la même forme qu'en C.
 int a = 5;
 int* b = &a;
 ```
-Toutes les fonctionnalités liés au pointeur en C existe aussi en c++
+Toutes les fonctionnalités liées au pointeur en C existe aussi en c++
 
 Cependant, le c++ offre une nouvelle notion qu'on appelle référence. Les références sont en réalité des pointeurs, mais ils sont plus simples d'utilisation que ces derniers et offrent certaines nouvelles fonctionnalités (Que je présenterai plus tard).
 ```cpp
@@ -18,7 +18,7 @@ std::cout << a << *b << c << std::endl;
 // contrairement a 'b' ou il faut écrire *b pour accéder a la valeur
 // Modifier 'c' revient a modifier 'a'
 ```
-Grosse différence cependant, les référence ne peuvent pas être **réassigné**
+Grosse différence cependant, les références ne peuvent pas être **réassignées**
 ```cpp
 int a = 5, b = 10;
 int* ptr = &a;
@@ -30,7 +30,7 @@ ref = b; // strictement équivalent a 'a = b'
 ```
 De plus, une référence ne peut pas être vide
 ```cpp
-int& ref; // Erreur ! Une référence doit être initialisé !
+int& ref; // Erreur ! Une référence doit être initialisée !
 ```
 
 De la même manière qu'une fonction peut recevoir un pointeur, elle peut recevoir des références.
