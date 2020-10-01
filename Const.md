@@ -25,10 +25,10 @@ Cependant, cela change avec les `pointeurs` :
 ```cpp
 int a = 5;
 int const b = 10;
-const int c = 10; // identique
+const int c = 10; // Identique
 
 const int& ref = a;
-int const& ref2 = a; // identique
+int const& ref2 = a; // Identique
 
 int const * ptr = &b; // Pointeur sur une variable constante, ptr peut être modifié mais pas *ptr
 int * const ptr2 = &b; // Pointeur constant sur une variable, ptr2 ne peut pas être modifié mais *ptr2 oui
@@ -46,7 +46,7 @@ int f(int const val)
 }
 
 int a = 5;
-f(a); // on voit ici que notre variable est automatiquement convertie vers `const int`
+f(a); // On voit ici que notre variable est automatiquement convertie vers `const int`
 ```
 
 ***
