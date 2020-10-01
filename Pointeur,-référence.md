@@ -25,7 +25,7 @@ int* ptr = &a;
 int& ref = a;
 
 ptr = &b;// Désormais, 'ptr' pointe sur 'b'
-ref = b; // strictement équivalent a 'a = b'
+ref = b; // strictement équivalent à 'a = b'
          // donc on modifie l'objet référencé mais on ne peut pas déplacer la référence 
 ```
 De plus, une référence ne peut pas être vide
