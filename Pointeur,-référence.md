@@ -7,7 +7,7 @@ int* b = &a;
 ```
 Toutes les fonctionnalités liés au pointeur en C existe aussi en c++
 
-Cependant, le c++ offre une nouvelle notion qu'on appelle référence. Les référence sont en réalité des pointeurs, mais ils sont plus simple d'utilisations que ces derniers et offres certaines nouvelles fonctionnalités (Que je présenterai plus tard).
+Cependant, le c++ offre une nouvelle notion qu'on appelle référence. Les références sont en réalité des pointeurs, mais ils sont plus simple d'utilisations que ces derniers et offrent certaines nouvelles fonctionnalités (Que je présenterai plus tard).
 ```cpp
 int a = 5;
 int* b = &a;
