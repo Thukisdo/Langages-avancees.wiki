@@ -10,9 +10,9 @@ public:
 }
 ```
 
-On parle de **surcharge d'opérateur**, lorsqu'on surcharge les opérateurs basique comme `+, -, >, <=, [], (), +=,...`
+On parle de **surcharge d'opérateur**, lorsqu'on surcharge les opérateurs basiques comme `+, -, >, <=, [], (), +=,...`
 
-Cela permet d'additionner deux objets de la même manière qu'on pourrait additionner deux entiers
+Cela permet d'additionner deux objets de la même manière qu'on pourrait additionner deux entiers :
 ```cpp
 int a = 5, b = 5;
 a = a + b;
@@ -22,7 +22,7 @@ c = c + d; // Ici, on utilise la surcharge de l'opérateur + et de l'opérateur 
 c += d; // Ici, on utilise la surcharge de l'opérateur +=
 ```
 
-Voici comment implémenter de telle fonctions :
+Voici comment implémenter de telles fonctions :
 ```cpp
 class maClasse {
 private:
