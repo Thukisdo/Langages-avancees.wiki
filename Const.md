@@ -13,7 +13,7 @@ On retrouve les mots clés `const` ainsi que `static`.
 ```cpp
 int a = 5;
 int const b = 10;
-const int d; // Erreur ! une variable constante n'a pas de valeurs
+const int d; // Erreur ! Une variable constante doit être initialisée
 
 a = b;
 b = a; // Erreur ! b est constante
@@ -37,21 +37,21 @@ int * const ptr2 = &b; // Pointeur constant sur une variable, ptr ne peut pas ê
 
 ***
 
-- il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres 
+- il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres :
 
 ```cpp
 int f(int const val)
 {
-  val = 10; // Erreur ! impossible de modifier une variable déclarer `const`
+  val = 10; // Erreur ! Impossible de modifier une variable déclarée `const`
 }
 
 int a = 5;
-f(a); // on voit ici que notre variable est automatiquement converti vers `const int`
+f(a); // on voit ici que notre variable est automatiquement convertie vers `const int`
 ```
 
 ***
 
-- il peut indiquer qu'une méthode ne modifie pas son objet
+- il peut indiquer qu'une méthode ne modifie pas son objet :
 
 ```cpp
 maClasse {
@@ -72,8 +72,8 @@ public:
 
 const maClasse test;
 
-test.ajouter(); // Erreur ! test est déclarer `const` mais ajouter n'est pas `const`
-test.afficher(); // Erreur ! test est déclarer `const` mais afficher n'est pas `const`
+test.ajouter(); // Erreur ! test est déclaré `const` mais ajouter n'est pas `const`
+test.afficher(); // Erreur ! test est déclaré `const` mais afficher n'est pas `const`
 test.afficherConst(); // Pas d'erreur
 ```
 
