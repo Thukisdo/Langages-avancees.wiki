@@ -10,7 +10,7 @@ int main()
   f(5);
   f(5.0);
   f('c');
-  // la fonction approprié est appelé
+  // la fonction appropriée est appelée
 }
 ```
 On appelle ce processus la `surcharge` de fonctions.
