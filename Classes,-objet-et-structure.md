@@ -1,5 +1,5 @@
 
-Le c++ combine a la fois les `structure` du C, ainsi que la notion de `classe`. En réalité, les deux ont un fonctionnement strictement identique, a une différence prés : Dans une classe, tout les `membres` sont `private` par défaut. Dans une `structure`, tout les `membres` sont `public` par défaut.
+Le c++ combine à la fois les `structures` du C, ainsi que la notion de `classe`. En réalité, les deux ont un fonctionnement strictement identique, à une différence près : Dans une classe, tous les `membres` sont `private` par défaut. Dans une `structure`, tout les `membres` sont `public` par défaut.
 
 ```cpp
 class maClasse {
@@ -12,7 +12,7 @@ struct maStruct {
 ```
 Contrairement au C, on peut directement utiliser `maStruct` au lieu de `struct maStruct`.
 
-Comme en C, on peut ajouter des `attributs` au classe, mais aussi des `méthodes` comme en java
+Comme en C, on peut ajouter des `attributs` au classe, mais aussi des `méthodes` comme en java :
 
 ```cpp
 class maClasse {
@@ -24,6 +24,6 @@ public:
 };
 ```
 
-Les `structure` peuvent également avoir des `méthodes`.
+Les `structures` peuvent également avoir des `méthodes`.
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
