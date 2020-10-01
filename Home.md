@@ -24,11 +24,11 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 
 2. [Librairie Standard](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
 
-3. [Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
+3. [namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
 
 4. [Pointeur, Référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
-5. [New, Delete, Delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
+5. [new, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
 
 6. [Surcharge de Fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
