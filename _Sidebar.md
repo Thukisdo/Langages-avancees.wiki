@@ -11,11 +11,11 @@
 
 3. [Namespace](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
 
-4. [Pointeur, référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
+4. [Pointeur, Référence](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
 
-5. [New, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
+5. [new, delete, delete[]](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
 
-6. [Surcharge de fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+6. [Surcharge de Fonction](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
 
 > ### Mot clé
 
@@ -27,9 +27,9 @@
 
 > ### Objet
 
-1. [Classes, objet et structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
+1. [Classes, Objet et Structure](https://github.com/Thukisdo/Langages-avancees/wiki/Classes,-objet-et-structure)
 
-2. [Constructeur et destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
+2. [Constructeur et Destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
 3. [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
 
@@ -37,15 +37,15 @@
 
 > ### Notion de base
 
-1. [Template, genericité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+1. [Template, Généricité](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
 
-2. [Exception et gestion d'erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
+2. [Exception et Gestion d'Erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
 > ### Objet
 
-3. [Surcharge d'opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
+3. [Surcharge d'Opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
 - [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
 
 ## Avancé - Mémoire
 
-[Pointeur intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
+[Pointeurs Intelligents](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
