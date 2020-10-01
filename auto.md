@@ -1,7 +1,7 @@
 
 Le mot clé `auto` permet d'effectuer de la déduction de type, de la même manière qu'un `template`.
 
-Cependant, on l'utilise pour déduire le type d'une variable selon le contexte
+Cependant, on l'utilise pour déduire le type d'une variable selon le contexte :
 
 ```cpp
 
@@ -19,7 +19,7 @@ auto tmp = high_resolution_clock::now();
 
 ```
 
-Il est conseillé d'utiliser le mot clé `auto` pour simplifier du code très lourd en syntaxe, mais il ne faut pas en abuser, ou cela risque de perdre le lecteur car il ne saura pas le type de chaque variable.
+Il est conseillé d'utiliser le mot clé `auto` pour simplifier du code très lourd en syntaxe, mais il ne faut pas en abuser, ou cela risque de perdre le lecteur car il ne saura pas le type de chaque variable :
 
 ```cpp
 auto a = 5; // a est il un char ? un short ? un int ? un long ?
