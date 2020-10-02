@@ -56,6 +56,7 @@ Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit 
 
 ## **Exemple :** Visiteur
 
+
 ```cpp
 class monVisiteur {
 public:
