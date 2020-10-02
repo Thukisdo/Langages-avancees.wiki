@@ -27,4 +27,4 @@ std::cout << maClasse::getNbrClasse(); // valide
 std::cout << a.getNbrClasse(); // valide, affiche le meme resultat qu'au dessus
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/auto)
