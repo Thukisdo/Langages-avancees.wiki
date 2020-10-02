@@ -97,4 +97,4 @@ monEtudiant Thukisdo(-1, 69);
 Thukisdo.galoper(); // pas de prob, monCheval est public dans la classe fille monEtudiant
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel)
+[→ Passer au cours Intermédiaire](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
