@@ -77,4 +77,4 @@ test.afficher(); // Erreur ! test est déclaré `const` mais afficher n'est pas 
 test.afficherConst(); // Pas d'erreur
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Static)
