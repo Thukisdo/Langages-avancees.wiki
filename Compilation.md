@@ -16,4 +16,4 @@ g++ -c maClasse.cpp -o maClasse.o
 g++ main.cpp maClasse.o -o maClasse.o
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Librairie-Standard)
