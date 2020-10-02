@@ -16,7 +16,7 @@ public:
 ```
 Pour déclarer une méthode `virtuel`, on utilise tout simplement le mot clé `virtual`. La première utilité de telle méthode, et de permettre au classes filles de les redéfinir si nécessaire. Prenez l'exemple suivant :
 ```cpp
-class monEtudiant {
+class monEtudiant : public maPersonne {
 private:
   int m_nEtu;
 public:
