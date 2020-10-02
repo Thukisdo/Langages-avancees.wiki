@@ -47,6 +47,8 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 2. [Constructeur et Destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
 3. [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
+* [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
+* [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
 
 ## Intermédiaire
 
