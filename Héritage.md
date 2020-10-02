@@ -61,4 +61,4 @@ Je ne vais pas détailler précisément la notion d'héritage, car elle a été 
 
 Je vais cependant entrer dans les détails spécifique au c++
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
