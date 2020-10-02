@@ -35,4 +35,4 @@ int& ref; // Erreur ! Une référence doit être initialisée !
 
 De la même manière qu'une fonction peut recevoir un pointeur, elle peut recevoir des références.
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/New,-delete,-delete%5B%5D)
