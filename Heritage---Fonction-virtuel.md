@@ -11,7 +11,7 @@ public:
   virtual void afficher() const // <-- On déclare afficher comme un méthode virtuel
   {
     std::cout << "J'ai " << m_age << " ans !";
-  }
+  };
 }
 ```
 Pour déclarer une méthode `virtuel`, on utilise tout simplement le mot clé `virtual`. La première utilité de telle méthode, et de permettre au classes filles de les redéfinir si nécessaire. Prenez l'exemple suivant :
@@ -26,7 +26,7 @@ public:
   virtual void afficher() const // <-- On redéfinit la méthode afficher() hérité de la classe maPersonne
   {
     std::cout << "J'ai " << m_age << " ans ! Mon numéro est " << m_nEtu;
-  }
+  };
 }
 ```
 ```cpp
