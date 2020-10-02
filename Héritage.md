@@ -52,7 +52,7 @@ On dit qu'un `Etudiant` est une `sous-classe` de `Personne`.
 
 Autrement dit, un `Etudiant` a toute les propriétés d'une `Personne` (un nom, un prénom, une date de naissance...), mais aussi des `attributs` spécifique, comme son numéro étudiant, sa bourse d'étude, etc...
 
-***
+# **Constructeur de la classe mère**
 
 Il est en général nécessaire d'appeler le constructeur de la classe mère a l'intérieur de la classe fille
 
@@ -72,8 +72,7 @@ public:
 }
 ```
 
-***
-
+# **Héritage multiple**
 
 Il est possible de réaliser de **`l'héritage multiple`**, dans quel cas, la `classe fille` hérite de tous les `attributs` et de toute les `méthodes` de toutes ses `classes parente`
 
