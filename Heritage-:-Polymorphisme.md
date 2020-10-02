@@ -54,8 +54,6 @@ Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit 
 
 ***
 
-<script src="//onlinegdb.com/embed/js/Bk83WlSUD?theme=undefined"></script>
-
 ## **Exemple :** Visiteur
 
 ```cpp
