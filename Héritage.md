@@ -13,7 +13,7 @@ class monEtudiant : public maPersonne
 Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Si la classe mère est `private`, alors ses membres, même si ils sont public en temps normal, ne seront pas accessible depuis l'extérieur de la `classe fille`.
 
 
-Les visibilité sont résumé ici
+Les visibilités sont résumés ici
 
 
 ![Tableau des visibilité](https://user.oc-static.com/files/385001_386000/385915.png)
