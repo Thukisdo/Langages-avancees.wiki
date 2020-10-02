@@ -48,7 +48,7 @@ $> j'ai 20 ans ! je suis numéro 99999999 !
 Au lieu d'avoir un tableau étudiants et un tableau de professeur, on utilise le polymorphisme pour appeler les bonnes méthodes.
 
 
-Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit précédemment, lors du polymorphisme, votre programme va devoir chercher quelle fonction appeler. En général, Il fait cette recherche en utilisant un structure qu'on appelle `vtable`. C'est une table répertoriant toutes les fonctions `virtuel` d'une classe. Donc, en plus d'appeler la fonction, il doit d'abord la trouver, ce qui représente un coût non négligeable lorsque vous effectuez des appel virtuel de manière intensive.
+Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit précédemment, lors du polymorphisme, votre programme va devoir chercher quelle fonction appeler. En général, Il fait cette recherche en utilisant un structure qu'on appelle `vtable`. C'est une table répertoriant toutes les fonctions `virtuel` d'une classe. Cette recherche représente un coût non négligeable lorsque vous effectuez des appel virtuel de manière intensive.
 
 ***
 
