@@ -47,8 +47,6 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 2. [Constructeur et Destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
 3. [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
-* [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
-* [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
 
 ## Intermédiaire
 
@@ -59,9 +57,11 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 2. [Exception et Gestion d'Erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
 > ### Objet
+1. [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
+
+2. [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
 
 3. [Surcharge d'Opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
-
 * [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
 
 ## Avancé - Mémoire
