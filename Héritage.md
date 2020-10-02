@@ -52,7 +52,7 @@ monEtudiant Thukisdo;
 Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré protected dans la classe fille 
                               // `monEtudiant`
 ```
-On dit qu'un `Etudiant` est une `sous-classe` de `Personne`.
+On dit qu'un `Etudiant` est une `sous-classe` de `Personne`, ou une `spécification` de `Personne`. Si l'héritage est public, on dit que `Etudiant` est une `Personne`.
 
 Autrement dit, un `Etudiant` a toute les propriétés d'une `Personne` (un nom, un prénom, une date de naissance...), mais aussi des `attributs` spécifique, comme son numéro étudiant, sa bourse d'étude, etc...
 
