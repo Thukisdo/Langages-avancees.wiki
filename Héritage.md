@@ -1,5 +1,5 @@
 
-
+# **Heritage**
 De la même manière qu'en java, une classe peut hériter d'une autre
 
 ```cpp
@@ -10,7 +10,13 @@ class monEtudiant : public maPersonne
 {...};
 ```
 
-Il est nécessaire d'indiquer si la `classe mère` est `private` ou `public`. Si la classe est `private`, alors ses membres ne seront pas accessible depuis l'extérieur de la `classe fille`.
+Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Si la classe mère est `private`, alors ses membres, même si ils sont public en temps normal, ne seront pas accessible depuis l'extérieur de la `classe fille`.
+
+
+Les visibilité sont résumé ici
+
+
+![Tableau des visibilité](https://user.oc-static.com/files/385001_386000/385915.png)
 
 ```cpp
 class maPersonne {
@@ -22,7 +28,7 @@ public:
   int variable_public;
 };
 
-class monEtudiant : private maPersonne { // <-- On déclare ici la classe mère comme 'private'
+class monEtudiant : protected maPersonne { // <-- On déclare ici la classe mère comme 'protected'
 public:
   void f()
   {
@@ -39,7 +45,7 @@ foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
 
 monEtudiant Thukisdo;
 
-Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré privé dans la classe fille 
+Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré protected dans la classe fille 
                               // `monEtudiant`
 ```
 On dit qu'un `Etudiant` est une `sous-classe` de `Personne`.
