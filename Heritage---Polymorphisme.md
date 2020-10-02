@@ -21,6 +21,7 @@ Lorsque vous appelez une méthode en utilisant un `pointeur` (ou une `référenc
 Avec une `méthode` `virtual`, **en utilisant `un pointeur` (ou une `référence`)**, votre programme va chercher, parmi les classes filles, quel `méthode` appeler. C'est le `dynamic binding` ou `Late binding`.
 
 ```cpp
+#include <vector>
 class groupeTD {
 private :
   std::vector<maPersonne*> tableauPersonne;
