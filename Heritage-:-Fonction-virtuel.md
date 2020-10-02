@@ -8,7 +8,7 @@ public:
   maPersonne(int age) : m_age(age) 
   {};
 
-  virtual void afficher() const // <-- On déclare afficher comme un méthode virtuel
+  virtual void afficher() const // <-- On déclare afficher comme une méthode virtuel
   {
     std::cout << "J'ai " << m_age << " ans !";
   };
