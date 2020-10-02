@@ -15,4 +15,4 @@ int main()
 ```
 On appelle ce processus la `surcharge` de fonctions.
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Const)
