@@ -10,16 +10,6 @@ class monEtudiant : public maPersonne
 {...};
 ```
 
-Contrairement au java, le c++ supporte **`l'héritage multiple`**
-
-```cpp
-class maPersonne {...};
-class monCheval {...};
-
-class monEtudiant : public maClasse, public monCheval 
-{...};
-```
-
 Il est nécessaire d'indiquer si la `classe mère` est `private` ou `public`. Si la classe est `private`, alors ses méthodes ne seront pas accessible depuis l'extérieur de la `classe fille`.
 
 ```cpp
