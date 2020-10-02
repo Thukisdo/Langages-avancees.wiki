@@ -38,4 +38,4 @@ Il est possible de déclarer des `namespace` dans des `namespace`. C'est le cas 
 std::chrono::high_resolution_clock::now();
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
