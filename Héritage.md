@@ -10,13 +10,15 @@ class monEtudiant : public maPersonne
 {...};
 ```
 
-Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Si la classe mère est `private`, alors ses membres, même si ils sont public en temps normal, ne seront pas accessible depuis l'extérieur de la `classe fille`.
+Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Cela change la visibilité des membres hérité de la classe mère : si la classe mère est declaré `private`, tous ses membres deviennent `private` dans la classe fille. Si elle est déclaré `public`, les membres ont la même visibilité dans la classe mère et dans la classe fille.
 
 
 Les visibilités sont résumés ici
 
 
 ![Tableau des visibilité](https://user.oc-static.com/files/385001_386000/385915.png)
+
+A titre d'information, vous pouvez vous contentez d'utiliser `public`, les utilisations de `private` et `protected` lors de l'héritage sont très peu fréquente. Pour ceux qui veulent s'attarder sur ce sujet, je vous invite a consultez [ce lien](http://www.gotw.ca/publications/mill06.htm)
 
 ```cpp
 class maPersonne {
