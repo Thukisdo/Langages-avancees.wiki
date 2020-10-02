@@ -49,7 +49,8 @@ foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
 
 monEtudiant Thukisdo;
 
-Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré privé dans la classe fille `monEtudiant`
+Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré privé dans la classe fille 
+                              // `monEtudiant`
 ```
 On dit qu'un `Etudiant` est une sous-classe de `Personne`.
 
