@@ -33,10 +33,6 @@
 
     * [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
 
-        * [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
-        * [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
-            * [Exemple du visiteur](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme#exemple--visiteur)
-
 ## Intermédiaire
 
 1. ### Notion de base
@@ -46,7 +42,7 @@
     * [Exception et Gestion d'Erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
 2. ### Objet
-
+    * [Fonction virtuel et Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel-et-polymorphisme)
     * [Surcharge d'Opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
         * [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
 
