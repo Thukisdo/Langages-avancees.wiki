@@ -11,7 +11,7 @@ pointeur->afficher(); // Quelle fonction est appeler ici ?
 ```
 `> j'ai -1 ans ! mon numéro est -1 !`
 
-C'est `monEtudiant::afficher()` qui a est appeler ! Même si `pointeur` est de type `maPersonne*`. _pourquoi ?_
+C'est `monEtudiant::afficher()` qui est appeler ! Même si `pointeur` est de type `maPersonne*`. _pourquoi ?_
 
 Ce processus s'appelle `Polymorphisme`, ou `dynamic binding`.
 
