@@ -21,4 +21,4 @@ int main()
 
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/namespace)
