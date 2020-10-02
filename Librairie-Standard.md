@@ -1,5 +1,5 @@
 
-En C, on utilisait le header `<stdlib.h>` et `<stdio.h>`. C'est ce qu'on appelle la librairie standard. Le c++ possède sa propre librairie standard, et on inclura en général le header `<iostream>`. C'est dans ce header que sont définis `std::cout` et `std::cin`
+En C, on utilisait le header `<stdlib.h>` et `<stdio.h>`. C'est ce qu'on appelle la l`ibrairie standard`. Le c++ possède sa propre `librairie standard`, et on inclura en général le header `<iostream>`. C'est dans ce header que sont définis `std::cout` et `std::cin`
 
 Ces objets se trouvent dans le `namespace std` : un namespace permet de regrouper des fonctions et des classes ensemble. Cela permet que deux fonctions aient le même nom, mais ne soient pas dans le même namespace.
 ```cpp
