@@ -12,6 +12,8 @@ class monEtudiant : public maPersonne
 
 Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Cela change la visibilité des membres hérité de la classe mère : si la classe mère est declaré `private`, tous ses membres deviennent `private` dans la classe fille. Si elle est déclaré `public`, les membres ont la même visibilité dans la classe mère et dans la classe fille.
 
+Une classe fille ne peut pas accéder au membre `private` de la classe mère.
+
 
 Les visibilités sont résumés ici
 
