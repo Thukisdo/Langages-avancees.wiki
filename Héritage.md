@@ -66,7 +66,8 @@ public:
 
 class monEtudiant : public maPersonne {
 public:
-  monEtudiant(int age) : m_age(age) {...}; // Erreur ! m_age est privé dans ce contexte, on peut donc pas l'initialiser
+  monEtudiant(int age) : m_age(age) {...}; // Erreur ! m_age est privé dans ce contexte, on peut donc pas 
+                                           // l'initialiser
   monEtudiant(int age) : maPersonne(age) {...}; // on Apelle donc le constructeur de la classe mère
 }
 ```
