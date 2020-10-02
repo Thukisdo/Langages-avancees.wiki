@@ -20,7 +20,7 @@ class monEtudiant {
 private:
   int m_nEtu;
 public:
-  maEtudiant(int age, int numeroEtudiant) : maPersonne(age), m_nEtu(numeroEtudiant)
+  monEtudiant(int age, int numeroEtudiant) : maPersonne(age), m_nEtu(numeroEtudiant)
   {};
 
   virtual void afficher() const 
