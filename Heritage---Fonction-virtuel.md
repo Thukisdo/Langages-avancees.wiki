@@ -38,4 +38,4 @@ Thukisdo.afficher(); // on utilise monEtudiant::afficher();
 ```
 Le mot clé `virtual`, permet donc au classe fille d'avoir un fonctionnement différent de leur classe mère, tout en implémentant toute leur fonctionnalités. La classe maPersonne peut avoir une méthode `monTitre()`, `monAge()` et `monTravail()` qui seront redéfinis ("Override") par `monEtudiant` pour modifier leur affichage par exemple.
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme)
