@@ -20,9 +20,7 @@ class monEtudiant : public maClasse, public monCheval
 {...};
 ```
 
-Il est nécessaire d'indiquer si la classe mère est `private` ou `public`. Si la classe est `private`, alors ses méthode ne seront pas accessible de puis l'extérieur de la classe fille.
-
-`protected` signifie qu'un `membre` est privé, mais reste accessible au `sous-classes`
+Il est nécessaire d'indiquer si la classe mère est `private` ou `public`. Si la classe est `private`, alors ses méthode ne seront pas accessible depuis l'extérieur de la classe fille.
 
 ```cpp
 class maPersonne {
@@ -44,13 +42,16 @@ public:
   }
 };
 ```
+Un membre `protected` est acessible par toutes les sous classe. C'est un `private` plus tolérant.
+On dit qu'un `Etudiant` est une sous-classe de `Personne`.
+Autrement dit, un `Etudiant` a toute les propriétes d'une personne (un nom, un prénom, une date de naissance...), mais aussi des attributs spécifique, comme son numéro étudiant, sa bourse d'étude, etc...
 ```cpp
-class maPersonne foo;
+maPersonne foo;
 foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
 
-class monEtudiant Thukisdo;
+monEtudiant Thukisdo;
 
-Thukisdo.variable_public = 5; // Erreur ! la classe `maPersonne` est declaré privé dans `monEtudiant`
+Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré privé dans la classe fille `monEtudiant`
 ```
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
