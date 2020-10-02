@@ -8,4 +8,4 @@ delete[] tableau;
 ```
 En c++, il n'existe pas de fonction `realloc`
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-de-fonctions)
