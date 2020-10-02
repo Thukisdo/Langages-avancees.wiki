@@ -111,4 +111,4 @@ void Fraction::afficher()
 }
 ```
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeurs-intelligents)
