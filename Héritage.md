@@ -89,7 +89,8 @@ public:
 
 class monEtudiant : public maPersonne, public monCheval {
 public:
-  monEtudiant(int age, int couleur) : maPersonne(age), monCheval(couleur) {...}; // on apelle donc les constructeur des classe mères
+  monEtudiant(int age, int couleur) : maPersonne(age), monCheval(couleur) {...}; 
+  // on apelle donc les constructeur des classe mères
 }
 
 monEtudiant Thukisdo(-1, 69);
