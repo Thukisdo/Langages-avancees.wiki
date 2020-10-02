@@ -32,7 +32,7 @@ public:
   int variable_public;
 };
 
-class monEtudiant : private maPersonne {
+class monEtudiant : private maPersonne { // <-- On déclare ici la classe mère comme 'private'
 public:
   void f()
   {
@@ -43,8 +43,6 @@ public:
 };
 ```
 Un membre `protected` est acessible par toutes les sous classe. C'est un `private` plus tolérant.
-On dit qu'un `Etudiant` est une sous-classe de `Personne`.
-Autrement dit, un `Etudiant` a toute les propriétes d'une personne (un nom, un prénom, une date de naissance...), mais aussi des attributs spécifique, comme son numéro étudiant, sa bourse d'étude, etc...
 ```cpp
 maPersonne foo;
 foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
@@ -53,5 +51,13 @@ monEtudiant Thukisdo;
 
 Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré privé dans la classe fille `monEtudiant`
 ```
+On dit qu'un `Etudiant` est une sous-classe de `Personne`.
+
+
+Autrement dit, un `Etudiant` a toute les propriétés d'une personne (un nom, un prénom, une date de naissance...), mais aussi des attributs spécifique, comme son numéro étudiant, sa bourse d'étude, etc...
+
+Je ne vais pas détailler précisément la notion d'héritage, car elle a été étudié en programmation orienté objet l'année derniere.
+
+Je vais cependant entrer dans les détails spécifique au c++
 
 [Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
