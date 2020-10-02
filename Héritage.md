@@ -10,7 +10,7 @@ class monEtudiant : public maPersonne
 {...};
 ```
 
-Il est nécessaire d'indiquer si la `classe mère` est `private` ou `public`. Si la classe est `private`, alors ses méthodes ne seront pas accessible depuis l'extérieur de la `classe fille`.
+Il est nécessaire d'indiquer si la `classe mère` est `private` ou `public`. Si la classe est `private`, alors ses membres ne seront pas accessible depuis l'extérieur de la `classe fille`.
 
 ```cpp
 class maPersonne {
