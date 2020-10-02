@@ -1,6 +1,6 @@
-Fonction virtuel
+# **Fonction virtuel**
 
-Je vais ici présenter le concept de méthode `virtuel`. Je détaillerai plus précisément a quoi sa sert dans le cours suivant. C'est une notion très importante, ainsi je vous invite a bien relire si vous ne comprenez pas
+Je vais ici présenter le concept de méthode `virtuel`. Je détaillerai plus précisément a quoi sa sert dans le cours qui vient. C'est une notion très importante, ainsi je vous invite a bien relire si vous ne comprenez pas
 
 ```cpp
 class maPersonne {
@@ -40,7 +40,7 @@ Thukisdo.afficher(); // on utilise monEtudiant::afficher();
 ```
 Le mot clé `virtual`, permet donc au classe fille d'avoir un fonctionnement différent de leur classe mère, tout en implémentant toute leur fonctionnalités. La classe maPersonne peut avoir une méthode `monTitre()`, `monAge()` et `monTravail()` qui seront redéfinis ("Override") par `monEtudiant` pour modifier leur affichage par exemple.
 
-### **Polymorphisme**
+# **Polymorphisme**
 
 Nous allons voir ici la principal utilité des fonctions `virtual`
 
