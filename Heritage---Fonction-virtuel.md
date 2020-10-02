@@ -37,3 +37,5 @@ machin.afficher(); // on utilise maPersonne::afficher();
 Thukisdo.afficher(); // on utilise monEtudiant::afficher();
 ```
 Le mot clé `virtual`, dans **cet utilisation**, sert uniquement d'indicateur pour le programmeur.
+
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
