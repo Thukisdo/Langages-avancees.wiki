@@ -25,7 +25,7 @@ public:
 
   virtual void afficher() const 
   {
-    std::cout << "J'ai " << m_age << " ans !";
+    std::cout << "J'ai " << m_age << " ans ! Mon numéro est " << m_nEtu;
   }
 }
 ```
