@@ -35,7 +35,7 @@
 
 * [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
 * [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
-- [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme#exemple--visiteur)
+* [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme#exemple--visiteur)
 
 ## Intermédiaire
 
