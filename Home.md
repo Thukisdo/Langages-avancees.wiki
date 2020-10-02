@@ -50,7 +50,7 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 
         * [Fonction virtuel](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Fonction-virtuel)
         * [Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage---Polymorphisme)
-            * [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme#exemple--visiteur)
+            * [Exemple du Visiteur](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Polymorphisme#exemple--visiteur)
 
 ## Intermédiaire
 
