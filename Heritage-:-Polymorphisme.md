@@ -72,7 +72,8 @@ public:
      std::cout << "C'est un enfant !" << std::endl;
   }
 };
-
+```
+```cpp
 class maPersonne {
 private:
    int m_age;
@@ -83,7 +84,8 @@ public
       visiteur.visit(*this); // Va appeler la méthode visit(maPersonne&);
    }
 }
-
+```
+```cpp
 class monEtudiant : public maPersonne {
 public:
    monEtudiant(int age) : maPersonne(age) {};
@@ -92,7 +94,8 @@ public:
       visiteur.visit(*this); // Va appeler la méthode visit(monEtudiant&);
    }
 };
-
+```
+```cpp
 class monEnfant : public maPersonne {
 public:
    monEnfant(int age) : maEnfant(age) {};
@@ -101,7 +104,8 @@ public:
       visiteur.visit(*this); // Va appeler la méthode visit(monEnfant&);
    }
 };
-
+```
+```cpp
 int main
 {
    monVisiteur visiteur;
