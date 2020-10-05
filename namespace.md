@@ -1,3 +1,5 @@
+# Namespace
+
 Un `namespace` désigne un espace de nom. Autrement dit, c'est un regroupement de symboles, que cela soit des classes, des fonctions, etc...
 
 Pour déclarer un `namespace` :
@@ -39,13 +41,20 @@ std::chrono::high_resolution_clock::now();
 ```
 Ici, le namespace chrono se trouve dans le namespace std.
 
-***
+## Utilité
 
+Les `namespace` permettent d'éviter les conflits entre deux éléments qui portent le même nom. Les `namespace` rajoute donc une surcouche aux identifiants.
+
+Une autre utilité est de pouvoir découper un programme en fonctionnalités : on pourrait regrouper toutes les fonctions d'erreur dans le `namespace error`, les fonctions d'affichage dans le `namespace affichage` etc...
+
+
+***
+## Namespace std
 Comme dit précédemment, il est considéré comme mauvais d'utiliser :
 ```
 using namespace std;
 ```
-L'objectif même des namespace est de pouvoir découper le code. En utilisant `using namespace std`, vous ignorez complétement ces découpages, et donc rendez obsolète l'utilisation des namespace. De plus, de nombreuses librairies utilise des classes ou des fonctions qui portent le même nom :
+L'objectif même des `namespace` est de pouvoir découper le code. En utilisant `using namespace std`, vous ignorez complétement ces découpages, et donc rendez obsolète l'utilisation des `namespace`. De plus, de nombreuses librairies utilise des classes ou des fonctions qui portent le même nom :
 ```cpp
 #include <vector>
 #include <SFML/graphics.hpp> // librairie graphique
@@ -57,5 +66,15 @@ String a; // std::string ? sf::String ?
 ```
 
 Je vous conseille de complétement oublier l'existence de `using namespace std` et de toujours préciser le nom complet.
+
+
+***
+
+
+# _**Pour résumer :**_
+
+- Les `namespace` permettent au compilateurs de résoudre les conflits de nom.
+- Les `namespace` permettent de regrouper du code en fonctionnalité.
+- Il est peut recommander d'utiliser `using namespace std`
 
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
