@@ -78,4 +78,13 @@ maClasse::afficher() // il est nécessaire de préciser de quelle classe on parl
 }
 ```
 
+# _**Pour résumer**_
+
+* Les `classes` et les `structures` ont le même fonctionnement. 
+* Une instance d'une `classe` est nommé `objet`
+* Une `classe` (ou une `structure`) peut avoir des variable nommés `attributs`
+* Une `classe` (ou une `structure`) peut avoir des fonctions nommés `méthodes`
+* Il est important de définir la `visibilité` des membres avec `private`, `protected` ou `public`
+* Par défaut dans une classe tout est `private`, dans une structure tout est `public`.
+
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
