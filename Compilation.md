@@ -5,7 +5,7 @@ De plus, on utilisera les extentions `.cpp` ou `.cc`, et `.hpp` ou `.hh`
 
 `.cpp` et `.cc` sont strictement identiques, ce n'est qu'une question de norme. Votre programme compilera peu importe lequel vous choisissez.
 
-# **Exemple**
+## **Exemple**
 
 ```bash
 g++ main.cpp -o main
