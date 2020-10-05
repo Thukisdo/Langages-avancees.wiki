@@ -47,6 +47,7 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
     * [Constructeur et Destructeur](https://github.com/Thukisdo/Langages-avancees/wiki/Constructeur-et-destructeur)
 
     * [Héritage](https://github.com/Thukisdo/Langages-avancees/wiki/H%C3%A9ritage)
+        * [Exemple de classes](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-classes)
 
 ## Intermédiaire
 
