@@ -94,3 +94,5 @@ void monEtudiant::afficherTout()
 ```
 
 Vous pouvez voir ce chef d'oeuvre en action ici : [onlineGDB](https://onlinegdb.com/HJ4a7et8P)
+
+[→ Je passe au cours Intermédiaire](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
