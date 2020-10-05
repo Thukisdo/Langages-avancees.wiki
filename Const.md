@@ -50,7 +50,7 @@ f(a); // On voit ici que notre variable est automatiquement convertie vers `cons
 ```
 
 ***
-
+Nous verrons la notion d'objet plus tard, mais je mets sa pour plus tard :
 - Il peut indiquer qu'une méthode ne modifie pas son objet :
 
 ```cpp
