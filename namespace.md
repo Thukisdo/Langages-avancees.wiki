@@ -39,12 +39,23 @@ std::chrono::high_resolution_clock::now();
 ```
 Ici, le namespace chrono se trouve dans le namespace std.
 
+***
+
 Comme dit précédemment, il est considéré comme mauvais d'utiliser :
 ```
 using namespace std;
 ```
-En effet, même si c'est très pratique d'écrire `string` plutôt que, `std::string`, cela revient a complètement ignoré le découpage des namespace.
-De plus, si vous l'écrivez a l'intérieur d'un `.hpp`, tout les fichier qui inclueront votre `fichier.hpp` contiendront la ligne `using namespace std`, ce qui risque donc de posez problème aux utilisateurs de votre code.
+L'objectif même des namespace est de pouvoir découper le code. En utilisant `using namespace std`, vous ignorez complétement ces découpages, et donc rendez obsolète l'utilisation des namespace. De plus, de nombreuses librairies utilise des classes ou des fonctions qui portent le même nom :
+```cpp
+#include <vector>
+#include <SFML/graphics.hpp> // librairie graphique
+using namespace std;
+using namespace sf;
 
+Vector2f a; // Est-ce un sf::Vector2f ? un sf::Vector<> ? un std::vector<> ?
+String a; // std::string ? sf::String ?
+```
+
+Je vous conseille de complétement oublier l'existence de `using namespace std` et de toujours préciser le nom complet.
 
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
