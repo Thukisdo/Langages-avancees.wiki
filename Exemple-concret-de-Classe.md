@@ -76,7 +76,7 @@ public:
 };
 ```
 ```cpp
-// maPersonne.cpp
+//monEtudiante.cpp
 
 monEtudiant(int const age, std::string const& nom, std::string const& prenom, int const bourse, int const numero) :
 maPersonne(age, nom, prenom), m_bourse(bourse), m_numero_etudiant(numero)
@@ -84,7 +84,7 @@ maPersonne(age, nom, prenom), m_bourse(bourse), m_numero_etudiant(numero)
 
 }
 
-void maPersonne::afficherTout()
+void monEtudiant::afficherTout()
 {
    afficher();
    std::cout << "Je suis aussi étudiant ! j'ai une bourse de " << m_bourse << " et je suis numéro " 
