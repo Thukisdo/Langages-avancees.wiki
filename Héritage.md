@@ -148,4 +148,7 @@ Thukisdo.galoper(); // pas de prob, monCheval est public dans la classe fille mo
 * Il est possible de changer la visibilité des membres des `classes mères` avec `private`, `protected` ou `public`
 * Il est possible d'appeler les `constructeurs` des `classes mères` a l'aide d'une `liste d'initialisation`
 
+
+> [**Exemple de classes**](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-classes)
+
 [→ Passer au cours Intermédiaire](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
