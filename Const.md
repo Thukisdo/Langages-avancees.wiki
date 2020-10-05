@@ -5,7 +5,7 @@ On retrouve les mots clés `const` ainsi que `static`.
 `const` peut avoir trois significations :
 
 
-***
+## Variable constante
 
 
 - Il peut indiquer qu'une variable est `constante` et ne peut pas être modifiée après avoir été assignée :
@@ -35,7 +35,7 @@ int * const ptr2 = &b; // Pointeur constant sur une variable, ptr2 ne peut pas �
 ```
 
 
-***
+## Argument constant
 
 - Il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres :
 
@@ -49,7 +49,9 @@ int a = 5;
 f(a); // On voit ici que notre variable est automatiquement convertie vers `const int`
 ```
 
-***
+## Objet et méthode constante
+
+
 Nous verrons la notion d'objet plus tard, mais je vous le dis maintenant
 - Il peut indiquer qu'une méthode ne modifie pas son objet :
 
