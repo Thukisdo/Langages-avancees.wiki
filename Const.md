@@ -40,7 +40,7 @@ int * const ptr2 = &b; // Pointeur constant sur une variable, ptr2 ne peut pas �
 - Il peut indiquer qu'une fonction ne pourra pas modifier ses paramètres :
 
 ```cpp
-int f(int const val)
+int f(int const& val)
 {
   val = 10; // Erreur ! Impossible de modifier une variable déclarée `const`
 }
