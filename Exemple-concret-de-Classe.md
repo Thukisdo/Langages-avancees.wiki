@@ -23,7 +23,8 @@ public:
 ```cpp
 // maPersonne.cpp
 
-maPersonne::maPersonne(int const& age, std::string const& nom, std::string const& prenom) : m_age(age), m_nom(nom), m_prenom(prenom)
+maPersonne::maPersonne(int const& age, std::string const& nom, std::string const& prenom) : m_age(age), m_nom(nom), 
+m_prenom(prenom)
 {
 
 }
@@ -86,7 +87,8 @@ maPersonne(age, nom, prenom), m_bourse(bourse), m_numero_etudiant(numero)
 void maPersonne::afficherTout()
 {
    afficher();
-   std::cout << "Je suis aussi étudiant ! j'ai une bourse de " << m_bourse << " et je suis numéro " << m_numero_etudiant << std::endl;
+   std::cout << "Je suis aussi étudiant ! j'ai une bourse de " << m_bourse << " et je suis numéro " 
+   << m_numero_etudiant << std::endl;
    galoper();
 }
 ```
