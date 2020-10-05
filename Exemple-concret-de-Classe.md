@@ -58,7 +58,7 @@ monCheval::monCheval(int const age, std::string const& prenom, std::string const
 
 void monCheval::galoper()
 {
-   std::cout << "HEUEHUEHHEUE" << " JE SUIS UN CHEVAL !\n"
+   std::cout << "HEUEHUEHHEUE" << " JE SUIS UN CHEVAL !\n";
 }
 ```
 
@@ -72,7 +72,7 @@ private:
    int m_numero_etudiant;
 
 public:
-   monEtudiant(int const age, std::string const& nom, std::string const& prenom, int const bourse, int const m_numero);
+   monEtudiant(int const age, std::string const& nom, std::string const& prenom, int const bourse, int const numero);
    void afficherTout() const;
 };
 ```
