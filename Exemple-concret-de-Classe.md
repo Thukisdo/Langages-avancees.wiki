@@ -40,18 +40,16 @@ void maPersonne::afficher()
 // monCheval.hpp
 class monCheval {
 private:
-   int m_age;
-   std::string m_prenom;
    std::string m_couleur;
 
 public:
-   monCheval(int const& age, std::string const& prenom, std::string const& couleur);
+   monCheval(std::string const& couleur);
    void galoper() const;
 };
 ```
 ```cpp
 // monCheval.cpp
-monCheval::monCheval(int const age, std::string const& prenom, std::string const& couleur) : m_age(age), m_prenom(prenom), m_couleur(couleur)
+monCheval::monCheval(std::string const& couleur) : m_couleur(couleur)
 {
 
 }
@@ -92,3 +90,5 @@ void maPersonne::afficherTout()
    galoper();
 }
 ```
+
+Vous pouvez voir ce chef d'oeuvre en action ici : [onlineGDB](https://onlinegdb.com/HJ4a7et8P)
