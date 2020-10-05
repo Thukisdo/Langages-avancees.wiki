@@ -43,5 +43,8 @@ Comme dit précédemment, il est considéré comme mauvais d'utiliser :
 ```
 using namespace std;
 ```
-En effet, même si c'est très pratique d'écrire `string` plutôt que, `std::string`, cela revient a complètement ignoré l'utilité des namespace.
+En effet, même si c'est très pratique d'écrire `string` plutôt que, `std::string`, cela revient a complètement ignoré le découpage des namespace.
+De plus, si vous l'écrivez a l'intérieur d'un `.hpp`, tout les fichier qui inclueront votre `fichier.hpp` contiendront la ligne `using namespace std`, ce qui risque donc de posez problème aux utilisateurs de votre code.
+
+
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
