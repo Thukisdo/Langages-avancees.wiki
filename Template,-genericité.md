@@ -1,5 +1,8 @@
+# Généricité 
 
-Le c++ intègre des notions de `généricité`. On appelle cela, des `Template`
+Le concept de généricité est assez simple : au lieu d'écrire un code identique qui change selon le type d'argument, on écrit une seule fonction qui accepte tout les arguments ! En c++, on appelle cela un `template`
+
+## Exemple
 
 ```cpp
 template<typename T>
@@ -8,14 +11,32 @@ void f(T a)
   std::cout << a;
 }
 
-f(5);
-f("Je suis une std::string");
-f('c');
+f(5); // apelle f(int)
+f("Je suis une std::string"); // appelle f(string)
+f('c'); // appelle f(char)
 ```
 
-Vous voyez que au lieu d'écrire 3 fonctions différentes, on a écrit une `fonction générique` qui accepte tout les types.
+Vous voyez que au lieu d'écrire 3 fonctions différentes, on a écrit **une** `fonction générique` qui accepte tout les types.
 
-Cependant il faut que le type soit compatible avec la fonction : 
+## Fonctionnement
+
+Pour créer une fonction générique, il faut précéder le nom de la fonction du mot clé `template<>`. A l'intérieur des `<>`, on va indiquer le nom des types que notre fonction prendra en arguments.
+
+```cpp
+template<typename T, typename X>
+void f(T a, X b);
+```
+Ici, la fonction `f` prendra en arguments deux types, un type `X`, et un type `T`
+
+Votre compilateur s'occupera de générer les différentes versions de `f` en remplaçant `X` et `T` par de vrais type.
+
+```cpp
+f(5, 5.0); // Le compilateur créera une fonction f, avec T = int, et X = float
+```
+
+# Restriction
+
+Votre compilateur ne peut pas cependant faire n'importe quoi. En effet, il faut que les types soit compatible avec le corps de la fonction :
 ```cpp
 template<typename T, typename X>
 void f(T a, X b)
@@ -27,4 +48,4 @@ f(5, "a"); // Erreur ! Aucun `template` valide trouvé : pas d'opérateur '+' en
 
 Le compilateur va effectuer de la `déduction de type`. Cette notion sera très importante plus tard.
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
+[→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
