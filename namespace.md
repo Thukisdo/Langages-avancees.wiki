@@ -37,5 +37,11 @@ Il est possible de déclarer des `namespace` dans des `namespace`. C'est le cas 
 ```cpp
 std::chrono::high_resolution_clock::now();
 ```
+Ici, le namespace chrono se trouve dans le namespace std.
 
+Comme dit précédemment, il est considéré comme mauvais d'utiliser :
+```
+using namespace std;
+```
+En effet, même si c'est très pratique d'écrire `string` plutôt que, `std::string`, cela revient a complètement ignoré l'utilité des namespace.
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Pointeur,-r%C3%A9f%C3%A9rence)
