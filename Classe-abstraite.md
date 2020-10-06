@@ -58,3 +58,10 @@ for(int i = 0; i < tableau.size(); i++)
     std::cout << tableau[i].afficher();
 ```
 On peut créer un tableau de `Forme`*, même si on ne peut pas créer de `Forme` en soit !
+
+# **_Pour résumer_**
+
+- En c++, une interface s'appelle classe abstraite
+- Une classe abstraite possède au moins une méthode `virtuelle pure`
+- Il est impossible de créer un objet de classe abstraite
+- On peut créer des pointeurs ou des référence vers une classe abstraite
