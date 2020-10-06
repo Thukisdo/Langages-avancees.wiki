@@ -186,4 +186,4 @@ Pour cela, il faut deux éléments :
 * Un `pointeur` (ou `référence`) vers un `objet`
 * déclarer une `méthode` comme `virtual`
 
-[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Template,-genericit%C3%A9)
+[Suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Classe-abstraite)
