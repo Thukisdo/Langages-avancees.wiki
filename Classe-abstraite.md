@@ -27,11 +27,32 @@ public:
 ```
 Vous pouvez voir qu'il s'agit de la combinaison du mot clé `virtual` avec le `= 0`.
 
-Une classe qui comporte une `fonction virtuelle pure` ne peut pas être instancié, même si elle a un constructeur.
+Une classe qui comporte une `méthode virtuelle pure` ne peut pas être instancié, même si elle a un constructeur.
 
 ```cpp
    Forme test; // Erreur ! Impossible de créer un objet abstrait
 ```
+
+
+***
+
+Il est tout a fait possible de combiner des méthodes virtuelle pure et des méthode classique a l'intérieur d'une même classe :
+
+```cpp
+class Forme {
+private:
+   int m_x;
+   int m_y;
+public:
+   virtual afficher() = 0;
+   void deplacer(int x, int y) {
+     m_x = x;
+     m_y = y;
+   }
+}
+```
+
+Ici, il est impossible de créer un objet de type Forme, car c'est une classe abstraite, mais toutes les classes filles hériteront de la méthode deplacer(int, int) !
 
 # Héritage
 
