@@ -12,7 +12,7 @@ class monEtudiant : public maPersonne
 
 On dit qu'un `Etudiant` est une `sous-classe` de `Personne`, ou une `spécification` de `Personne`. Si l'héritage est public, on dit que `Etudiant` **_est_** une `Personne`.
 
-Autrement dit, un `Etudiant` hérite de toutes les membres d'une Personne (ses attributs nom, prénom, date de naissance), mais possède aussi des membres qui lui sont propre (un numéro étudiant, un montant de bourse).
+Autrement dit, un `Etudiant` hérite de tous les membres d'une Personne (ses attributs nom, prénom, date de naissance), mais possède aussi des membres qui lui sont propres (un numéro étudiant, un montant de bourse).
 
 ## Exemple
 
@@ -21,7 +21,7 @@ class maPersonne
 {
 private:
      int m_age;
-     std::string m_penom;
+     std::string m_prenom;
      std::string m_nom;
 public:
      void afficheNom()
@@ -47,17 +47,17 @@ Vous pouvez voir que la classe `monEtudiant` appelle la méthode `afficherNom()`
 
 # Visibilité
 
-Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Cela change la visibilité des membres hérité de la classe mère : si la classe mère est declaré `private`, tous ses membres deviennent `private` dans la classe fille. Si elle est déclaré `public`, les membres ont la même visibilité dans la classe mère et dans la classe fille.
+Il est nécessaire d'indiquer si la `classe mère` est `private`,`public` ou `protected`. Cela change la visibilité des membres hérités de la classe mère : si la classe mère est declarée `private`, tous ses membres deviennent `private` dans la classe fille. Si elle est déclarée `public`, les membres ont la même visibilité dans la classe mère et dans la classe fille.
 
 Une classe fille ne peut pas accéder au membre `private` de la classe mère.
 
 
-Les visibilités sont résumés ici
+Les visibilités sont résumées ici
 
 
 ![Tableau des visibilité](https://user.oc-static.com/files/385001_386000/385915.png)
 
-A titre d'information, vous pouvez vous contentez d'utiliser `public`, les utilisations de `private` et `protected` lors de l'héritage sont très peu fréquente. Pour ceux qui veulent s'attarder sur ce sujet, je vous invite a consultez [ce lien](http://www.gotw.ca/publications/mill06.htm)
+A titre d'information, vous pouvez vous contentez d'utiliser `public`, les utilisations de `private` et `protected` lors de l'héritage sont très peu fréquentes. Pour ceux qui veulent s'attarder sur ce sujet, je vous invite a consultez [ce lien](http://www.gotw.ca/publications/mill06.htm)
 
 ```cpp
 class maPersonne {
@@ -79,20 +79,20 @@ public:
   }
 };
 ```
-Un membre `protected` est acessible par toutes les sous classes.
+Un membre `protected` est accessible par toutes les sous-classes.
 ```cpp
 maPersonne foo;
-foo.variable_public = 5; // ici `variable_public` est accessible de l'exterieur
+foo.variable_public = 5; // ici `variable_public` est accessible de l'extérieur
 
 monEtudiant Thukisdo;
 
-Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declaré protected dans la classe fille 
+Thukisdo.variable_public = 5; // Erreur ! la classe mère `maPersonne` est declarée protected dans la classe fille 
                               // `monEtudiant`
 ```
 
 # **Constructeur de la classe mère**
 
-Il est en général nécessaire d'appeler le constructeur de la classe mère a l'intérieur de la classe fille
+Il est en général nécessaire d'appeler le constructeur de la classe mère à l'intérieur de la classe fille
 
 ```cpp
 class maPersonne {
@@ -106,13 +106,13 @@ class monEtudiant : public maPersonne {
 public:
   monEtudiant(int age) : m_age(age) {...}; // Erreur ! m_age est privé dans ce contexte, on peut donc pas 
                                            // l'initialiser
-  monEtudiant(int age) : maPersonne(age) {...}; // on Apelle donc le constructeur de la classe mère
+  monEtudiant(int age) : maPersonne(age) {...}; // on appelle donc le constructeur de la classe mère
 }
 ```
 
 # **Héritage multiple**
 
-Il est possible de réaliser de **`l'héritage multiple`**, dans quel cas, la `classe fille` hérite de tous les `attributs` et de toute les `méthodes` de toutes ses `classes parente`
+Il est possible de réaliser de **`l'héritage multiple`**, dans quel cas, la `classe fille` hérite de tous les `attributs` et de toutes les `méthodes` de toutes ses `classes parentes`
 
 ```cpp
 class maPersonne {
@@ -134,7 +134,7 @@ public:
 class monEtudiant : public maPersonne, public monCheval {
 public:
   monEtudiant(int age, int couleur) : maPersonne(age), monCheval(couleur) {...}; 
-  // on apelle donc les constructeur des classe mères
+  // on appelle donc les constructeurs des classes mère
 }
 
 monEtudiant Thukisdo(-1, 69);
@@ -143,10 +143,10 @@ Thukisdo.galoper(); // pas de prob, monCheval est public dans la classe fille mo
 
 # _**Pour résumer**_
 
-* Une classe peut `hériter` d'une ou plusieurs `classe mère`.
-* Une classe `hérite` de tous les `membres` de ses `classes mères`.
+* Une classe peut `hériter` d'une ou plusieurs `classes mère`.
+* Une classe `hérite` de tous les `membres` de ses `classes mère`.
 * Il est possible de changer la visibilité des membres des `classes mères` avec `private`, `protected` ou `public`
-* Il est possible d'appeler les `constructeurs` des `classes mères` a l'aide d'une `liste d'initialisation`
+* Il est possible d'appeler les `constructeurs` des `classes mères` à l'aide d'une `liste d'initialisation`
 
 
 > [**Exemple de classes**](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-classes)
