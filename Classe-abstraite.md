@@ -1,8 +1,8 @@
 # Classe abstraite
 
-En orienté objet, il existe un type de classe spéciale qu'on appelle `interface`.
+En orienté objet, il existe un type spéciale qu'on appelle `interface`.
 
-Une interface décrit le comportement d'un objet, sans pour autant implémenter ces fonctionnalités.
+Une interface décrit le comportement d'un objet, sans pour autant implémenter ses fonctionnalités.
 
 En C++, on parle de `classe Abstraite`.
 
@@ -16,7 +16,7 @@ Par contre, une `Forme` décrit comment devrait se comporter un objet : un carr�
 
 ## Fonction virtuelle pure
 
-Une `classe abstraite` ne peut pas être instancié : elle sert de base pour ses `classes filles`. Pour créer une `classe abstraite`, il suffit de déclarer **au moins une** méthode comme `virtuelle pure`, comme ceci :
+Pour créer une `classe abstraite`, il suffit de déclarer **au moins une** méthode comme `virtuelle pure`, comme ceci :
 
 ```cpp
 class Forme
