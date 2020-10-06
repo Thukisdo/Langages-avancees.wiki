@@ -44,9 +44,9 @@
 2. ### Objet
     * [Fonction virtuel et Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel-et-polymorphisme)
         * [Exemple du visiteur](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel-et-polymorphisme#exemple--visiteur)
+    * [Classe abstraite](https://github.com/Thukisdo/Langages-avancees/wiki/Classe-abstraite)
     * [Surcharge d'Opérateur](https://github.com/Thukisdo/Langages-avancees/wiki/Surcharge-d'op%C3%A9rateurs)
         * [Exemple](https://github.com/Thukisdo/Langages-avancees/wiki/Exemple-de-surcharge-d'op%C3%A9rateur-simple)
-    * [Classe abstraite](https://github.com/Thukisdo/Langages-avancees/wiki/Classe-abstraite)
 
 ## Avancé - Mémoire
 
