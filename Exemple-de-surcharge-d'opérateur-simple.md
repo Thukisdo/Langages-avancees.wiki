@@ -34,7 +34,7 @@ Pour le constructeur et le destructeur, rien de particulier :
 
 ```cpp
 // Fraction.cpp
-Fraction::Fraction(double dividende, double diviseur) m_dividende(dividende), m_diviseur(diviseur)
+Fraction::Fraction(double dividende, double diviseur) : m_dividende(dividende), m_diviseur(diviseur)
 {
 }
 
