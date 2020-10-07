@@ -16,7 +16,7 @@ public:
   };
 }
 ```
-Pour déclarer une méthode `virtuel`, on utilise tout simplement le mot clé `virtual`. La première utilité de telle méthode, et de permettre au classes filles de les redéfinir si nécessaire. Prenez l'exemple suivant :
+Pour déclarer une méthode `virtuel`, on utilise tout simplement le mot clé `virtual`. La première utilité de telle méthodes, et de permettre au classes filles de les redéfinir si nécessaire. Prenez l'exemple suivant :
 ```cpp
 class monEtudiant : public maPersonne {
 private:
@@ -79,7 +79,7 @@ public:
    }
    void afficher()
    {
-       for(int i = 0; i < tableauPersonne.size(); i++
+       for(int i = 0; i < tableauPersonne.size(); i++)
           tableauPersonne[i]->afficher();//
    }
 }
