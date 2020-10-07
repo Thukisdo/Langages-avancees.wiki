@@ -94,7 +94,7 @@ Au lieu d'avoir un tableau étudiants et un tableau de professeur, on utilise le
 Un tableau rempli d'objet différent est appelé `Collection hétérogène`
 
 
-Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit précédemment, lors du polymorphisme, votre programme va devoir chercher quelle fonction appeler. En général, Il fait cette recherche en utilisant un structure qu'on appelle `vtable`. C'est une table répertoriant toutes les fonctions `virtuel` d'une classe. Cette recherche représente un coût non négligeable lorsque vous effectuez des appel a une méthode polymorphe de manière intensive.
+Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit précédemment, lors du polymorphisme, votre programme va devoir chercher quelle méthodeappeler. En général, Il fait cette recherche en utilisant une structure qu'on appelle `vtable`. C'est une table répertoriant toutes les fonctions `virtuel` d'une classe. Cette recherche représente un coût non négligeable lorsque vous effectuez des appel a une méthode polymorphe de manière intensive.
 
 ***
 
