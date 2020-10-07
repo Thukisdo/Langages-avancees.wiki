@@ -67,8 +67,8 @@ Fraction Fraction::operator+(Fraction const& val)
   Fraction resultat;
   if (val.diviseur != m_diviseur)
   {
-    resultat.m_diviseur = m_diviseur * val.m_diviseur;
-    resultat.m_dividende = m_dividende * val.m_diviseur;
+    resultat.m_diviseur *= val.m_diviseur;
+    resultat.m_dividende *= val.m_diviseur;
     resultat.m_dividende += val.m_dividende * m_diviseur;
   } else {
     resultat.m_diviseur = m_diviseur;
