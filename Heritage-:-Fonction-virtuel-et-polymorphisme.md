@@ -104,15 +104,15 @@ Aussi puissant que soit cet fonctionnalité, elle n'est pas gratuite. Comme dit 
 ```cpp
 class monVisiteur {
 public:
-  void visit(maPersonne& personne)
+  void visit(maPersonne const& personne)
   {
      std::cout << "C'est une personne !" << std::endl;
   }
-  void visit(monEtudiant& etudiant)
+  void visit(monEtudiant const& etudiant)
   {
      std::cout << "C'est un etudiant !" << std::endl;
   }
-  void visit(monEnfant& enfant)
+  void visit(monEnfant const& enfant) 
   {
      std::cout << "C'est un enfant !" << std::endl;
   }
@@ -156,7 +156,7 @@ int main
    monVisiteur visiteur;
    std::vector<maPersonne*> tableau;
    for (int i = 0; i < 3; i++) tableau.push_back(new maPersonne(i));
-   for (int i = 0; i < 3; i++) tableau.push_back(new monRtudiant(i));
+   for (int i = 0; i < 3; i++) tableau.push_back(new monEtudiant(i));
    for (int i = 0; i < 3; i++) tableau.push_back(new monEnfant(i));
 
    for (int i = 0; i < tableau.size(); i++)
