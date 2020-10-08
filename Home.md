@@ -16,7 +16,7 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 ### Sommaire
 # Extra
 
-[Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git) : Fourni par Théophile, modifié par Thukisdo
+[Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git) : Créer par Théophile, modifié par Thukisdo
 # C++
 ## Basique
 
