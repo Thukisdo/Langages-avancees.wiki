@@ -42,7 +42,7 @@ git clone <lien de votre repo github>
 C'est bon vous avez votre repo de pret surtout ne pas faire de : `git init` ou de  `git remote` ! En effet, en clonant,
 git va automatiquement configurez votre repo local.
 
-#Travaillez avec Git
+# Travaillez avec Git
 ## Envoyer des modifications
 Une fois que vous avez travaillez sur votre repo local, vous risquez d'avoir envie d'envoyer votre travail sur github
 (Pour que les autres puissent le récuperer par exemple !).
@@ -145,7 +145,7 @@ Pour cela, rien de plus simple, il suffit de faire `git pull`, il y aura alors d
     
 Une fois que vous avez rattraper le retard et fusionnez vos branches, vous pouvez `git push`.
 Vous pouvez reprendre le travail, est recommencez le moment venu !
-## Fusion
+# Fusion
 Il arrive que git ne soit pas capable de fusionnez automatiquement votre travail local, avec le travail distant :
 Vous allez devoir faire une fusion manuelle ! Vous rentrerez en mode fusion automatiquement si nécessaire :
 
@@ -176,8 +176,8 @@ Une fois que vous avez résolu les conflits, vous pouvez `git add` le fichier.
 Une fois que vous avez résolu tout les conflits, `git commit` confirmera puis vous fera quitter le mode fusion.
 C'est terminer, vous pouvez désormais reprendre le travail ou push.
 
-## Utilisation avancé
-### Les branches
+# Utilisation avancé
+## Les branches
 De base vous utilisez la branch master c'est la branche par defaut de git. Il est possible plusieurs branches : par exemple,
 vous pourriez avoir une branche dédié au bug, une branche dédié a ajouter de nouvelles fonctionnalités, etc...
 Pour créer une nouvelle branche on utilise la commande : 
@@ -197,7 +197,7 @@ Pour afficher les branch :
 git branch
 ```
 
-### Fusion de deux branches
+## Fusion de deux branches
 Il est possible de fusionner deux branches pour fusionner le contenue de la branche B sur la A (il faut être positionner sur la branche A) faire :
 ```shell
 git merge B
@@ -205,7 +205,7 @@ git merge B
 Dans le meilleurs des cas cela fonctionne sans rien faire d'autre mais dans la majorité des cas 
 il y aura des conflits et il faudra faire une fusion manuelle.
 
-### Git push
+## Git push
 Si vous créez une branche en local, elle n'existera pas sur le repo distant, vous ne pourrez donc pas `git push`.
 Pour cela, rien de plus simple :
 ```bash
@@ -214,7 +214,7 @@ git push -u
 Ici, `-u` indique au push de créer une branche sur le repo distant ! Il n'est donc nécessaire de le faire que la premiere fois
 que vous pushez la branche.
 
-### Utilisation
+## Utilisation
 Vous utilisez correctement les branches, je vous conseille de suivre cette méthode :
 * Créer une branche pour corriger un bug, ajouter une fonctionnalité, (etc...) Par exemple, prenons la branche `Bug#001`
 * Travaillez sur cette branche, faire des commit, (etc...)
@@ -224,7 +224,7 @@ Il s'agit d'une demande, **visible de tout le monde**, qui indiquera que vous so
 dans la `branche` `master`. Une fois la demande validé, toutes les modifications de `bug#001` seront `fusionné` a `master`.
 Vous pouvez alors supprimer `bug#001`, et créer la branche `bug#002` !
 
-## Voir qui fait quoi
+# Voir qui fait quoi
 Lorsque vous bossez en groupe c'est toujours bien de savoir qui écrit quoi on peut le voir avec la commande :
 ```shell
 git blame fichier.txt
