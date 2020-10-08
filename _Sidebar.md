@@ -2,7 +2,7 @@
 
 # Extra
 
-* [Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git) : Créer par Théophile, modifié par Thukisdo
+* [Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git)
 
    * [Créer un repo](https://github.com/Thukisdo/Langages-avancees/wiki/Git#cr%C3%A9er-un-r%C3%A9pository)
 
