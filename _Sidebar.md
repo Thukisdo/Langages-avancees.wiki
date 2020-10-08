@@ -1,5 +1,9 @@
 ### [Accueil](https://github.com/Thukisdo/Langages-avancees/wiki)
 
+# Extra
+
+[Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git) : Créer par Théophile, modifié par Thukisdo
+# C++
 ## Basique
 
 1. ### Notion de base
