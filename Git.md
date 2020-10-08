@@ -1,3 +1,8 @@
+Page écrite par **Théophile**
+_modifié par Thukisdo_
+
+Tous les droits et les remerciements lui reviennent.
+
 # Guide utilisation git
 # Créer un répository
 ### Depuis votre machine local
