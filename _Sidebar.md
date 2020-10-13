@@ -55,7 +55,7 @@
 
 # Extra
 
-* [Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git)
+## [Résumé git](https://github.com/Thukisdo/Langages-avancees/wiki/Git)
 
    * [Créer un repo](https://github.com/Thukisdo/Langages-avancees/wiki/Git#cr%C3%A9er-un-r%C3%A9pository)
 
@@ -67,4 +67,4 @@
 
    * [**_Pour résumer_**](https://github.com/Thukisdo/Langages-avancees/wiki/Git#pour-r%C3%A9sumer)
 
-* [Utilisation de GDB](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB)
+## [Utilisation de GDB](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB)
