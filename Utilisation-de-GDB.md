@@ -365,4 +365,3 @@ $2 = {1, 2, 3, 4, 5}
 * Il est possible de mettre plusieurs breakpoints dans le meme programme
 * **Il faut compiler avec `-g` pour que GDB marche correctement**
 
-[→ Je passe au C++](https://github.com/Thukisdo/Langages-avancees/wiki/Compilation)
