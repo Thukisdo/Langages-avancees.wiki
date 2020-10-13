@@ -69,5 +69,5 @@ Parfois, il arrive qu'on veuille donner des noms a des template particulier :
 ```cpp
 typedef monTableau<int> tableauEntier;
 ```
-Ici, cela permettrait de créer des objet de type tableauEntier au lieu de devoir écrire monTableau<int> a chaque fois !
+Ici, cela permettrait de créer des objet de type `tableauEntier` au lieu de devoir écrire `monTableau<int>` a chaque fois !
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
