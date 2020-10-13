@@ -83,3 +83,15 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
    * [**_Pour résumer_**](https://github.com/Thukisdo/Langages-avancees/wiki/Git#pour-r%C3%A9sumer)
 
 ## [Utilisation de GDB](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB)
+
+   * [Exemple 1](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#exemple-1)
+
+   * [Exemple 2](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#exemple-2)
+
+   * [Exemple 3](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#exemple-3)
+
+   * [Exemple 3 bis](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#exemple-3-bis)
+
+   * [Utilisation Avancé](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#utilisations-avanc%C3%A9es)
+
+   * [**_Pour Résumer_**](https://github.com/Thukisdo/Langages-avancees/wiki/Utilisation-de-GDB#pour-r%C3%A9sumer)
