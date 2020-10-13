@@ -24,7 +24,7 @@ Pour créer une fonction générique, il faut précéder le nom de la fonction d
 
 ```cpp
 template<typename T, typename X>
-void f(T a, X b);
+void f(T a, X b) {...};
 ```
 Ici, la fonction `f` prendra en arguments deux types, un type `X`, et un type `T`
 
@@ -47,5 +47,21 @@ f(5, "a"); // Erreur ! Aucun `template` valide trouvé : pas d'opérateur '+' en
 ```
 
 Le compilateur va effectuer de la `déduction de type`. Cette notion sera très importante plus tard.
+
+# Classe générique
+
+De la même manière qu'il est possible de créer des Template de fonctions, on peut créer des Template de classe.
+
+```cpp
+template<typename T>
+class monTableau {
+private:
+    T* m_tableau;
+    int m_taille;
+public:
+    ...
+}
+```
+Ici, le template monTableau permettrait de gérer tout les types de tableau ! C'est bien plus efficace que d'écrire `monTableauEntier` puis `monTableauFlottant` etc...
 
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
