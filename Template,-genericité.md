@@ -64,4 +64,10 @@ public:
 ```
 Ici, le template monTableau permettrait de gérer tout les types de tableau ! C'est bien plus efficace que d'écrire `monTableauEntier` puis `monTableauFlottant` etc...
 
+Parfois, il arrive qu'on veuille donner des noms a des template particulier :
+
+```cpp
+typedef monTableau<int> tableauEntier;
+```
+Ici, cela permettrait de créer des objet de type tableauEntier au lieu de devoir écrire monTableau<int> a chaque fois !
 [→ Cours suivant](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
