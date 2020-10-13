@@ -1,10 +1,10 @@
-#Utilisation de GDB
+# Utilisation de GDB
 GDB est un outil de debug. Il permet, entre autre, de pouvoir étudier le comportement d'un programme, et ainsi
 trouvez des bugs.
 
 Au lieu de vous expliquer tout ce qu'il peut faire, je préfère vous montrer un exemple concret.
 
-#Exemples
+# Exemples
 Les exemples seront de difficulté croissante, et montreront à chaque fois une nouvelle feature de GDB.
 _Pour utiliser GDB, ne pas oublier de compiler avec **-g** ! Sinon, votre GDB risque d'étre imprécis, voir de ne
 pas fonctionner du tout !_
