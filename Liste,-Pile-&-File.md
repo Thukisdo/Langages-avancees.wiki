@@ -1,6 +1,6 @@
 # Liste, Pile et File
 La librairie standard propose aussi des conteneurs utilisant des listes chainée.
-Par default, les liste chainés sont à doublement chainées, mais il existe
+Par default, les liste chainés sont doublement chainées, mais il existe
 aussi des variations simple.
 ## Liste
 
