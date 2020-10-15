@@ -47,11 +47,11 @@
 
     * Conteneurs
 
-        * [Tableaux](https://github.com/Thukisdo/Langages-avancees/wiki/Conteneurs---Tableaux)
+        * [Tableaux, Vector & array](https://github.com/Thukisdo/Langages-avancees/wiki/Conteneurs---Tableaux)
 
         * [Iterateurs](https://github.com/Thukisdo/Langages-avancees/wiki/Iterateurs)
 
-        * [Liste](https://github.com/Thukisdo/Langages-avancees/wiki/Liste,-Pile-&-File)
+        * [Liste, Pile & File](https://github.com/Thukisdo/Langages-avancees/wiki/Liste,-Pile-&-File)
 
         * [Map & Set (WIP)](https://github.com/Thukisdo/Langages-avancees/wiki/Map-&-Set)
 
