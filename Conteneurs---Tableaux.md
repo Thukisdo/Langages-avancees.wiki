@@ -104,7 +104,7 @@ tableau.reserve(400)
 ```cpp
 std::vector<monEtudiant> tableau = {monEtudiant("Thukisdo",20, -1)};
 
-for (int i = 0; i < tableau; i++)
+for (int i = 0; i < tableau.size(); i++)
     tableau[i].afficher();
 ```
 
@@ -122,9 +122,9 @@ tableau[0].setPrenom("Thusekido");
 
 Thukisdo.afficher() // "Je suis Thukisdo !"
 tableau[0].afficher(); // "Je suis Thusekido !"
-tableau[0] =/= Thukisdo
+// tableau[0] =/= Thukisdo
 ```
-Cela peut parfois poser problème, notamment lorsque les copies sont chere, Imaginez un tableau de tableau :
+Cela peut parfois poser problème, notamment lorsque les copies sont chère, Imaginez un tableau de tableau :
 ```cpp
 std::vector<std::vector<Etudiant>> groupeTd;
 std::vector<Etudiant> nouveauTD;
