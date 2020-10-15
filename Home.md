@@ -57,6 +57,20 @@ Vous trouverez ici une cheatsheet du c++ et des choses que j'estime utiles pour 
 
     * [Exception et Gestion d'Erreur](https://github.com/Thukisdo/Langages-avancees/wiki/Exception-et-gestion-d'erreurs)
 
+2. ### Librairie Standard
+
+    * [String](https://github.com/Thukisdo/Langages-avancees/wiki/String)
+
+    * Conteneurs
+
+        * [Tableaux, Vector & array](https://github.com/Thukisdo/Langages-avancees/wiki/Conteneurs---Tableaux)
+
+        * [Iterateurs](https://github.com/Thukisdo/Langages-avancees/wiki/Iterateurs)
+
+        * [Liste, Pile & File](https://github.com/Thukisdo/Langages-avancees/wiki/Liste,-Pile-&-File)
+
+        * [Map & Set (WIP)](https://github.com/Thukisdo/Langages-avancees/wiki/Map-&-Set)
+
 2. ### Objet
     * [Fonction virtuel et Polymorphisme](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel-et-polymorphisme)
         * [Exemple du visiteur](https://github.com/Thukisdo/Langages-avancees/wiki/Heritage-:-Fonction-virtuel-et-polymorphisme#exemple--visiteur)
