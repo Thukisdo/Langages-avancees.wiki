@@ -47,7 +47,7 @@
 
     * Conteneurs
 
-        * [Tableaux](https://github.com/Thukisdo/Langages-avancees/wiki/String)
+        * [Tableaux](https://github.com/Thukisdo/Langages-avancees/wiki/Conteneurs---Tableaux)
 
         * [Iterateurs](https://github.com/Thukisdo/Langages-avancees/wiki/Iterateurs)
 
