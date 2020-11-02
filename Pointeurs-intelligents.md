@@ -1,7 +1,7 @@
 
 En c++, il est considéré comme mauvais d'utiliser des `pointeurs nus` (`naked pointers`). On désigne par ce terme les `pointeurs` comme on les utilise en C.
 
-A la place, on préfère utiliser ce qu'on appelle des `pointeurs intelligents`.
+A la place, on préfère utiliser ce qu'on appelle des `pointeurs intelligents` :
 
 ```cpp
 #include <memory>
@@ -16,7 +16,7 @@ Les `pointeurs` sont contenus a l'intérieur d'une classe nommé `pointeurs inte
 
 Tout les pointeurs intelligents ont un fonctionnement en commun. Leur fonctionnement spécifique est détaillé plus bas.
 
-Ces pointeurs s'utilise comme en C.
+Ces pointeurs s'utilise comme en C :
 
 ```cpp
 std::unique_ptr<int[]> monPointeur(new int[50]);
@@ -27,7 +27,7 @@ int a = monPointeur[0];
 // pas besoin de faire de `delete`, le pointeur le fera tout seul
 ```
 
-Il est possible d'obtenir le pointeur nu 
+Il est possible d'obtenir le pointeur nu :
 ```cpp
 std::unique_ptr<int[]> monPointeur = std::make_unique<int[]>(50);
 
