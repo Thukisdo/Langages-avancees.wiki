@@ -53,7 +53,7 @@ std::shared_ptr<int> monPointeur;
 std::shared_ptr<int> monPointeur = std::make_shared<int>();
 std::shared_ptr<int> a, b, c, d;
 
-a = b = c = d = monPointeur; // Tout les pointeurs pointe vers la même mémoire
+a = b = c = d = monPointeur; // Tout les pointeurs pointent vers la même mémoire
 // ici, tous les pointeurs seront détruits, plus personne ne pointe donc vers la mémoire
 // elle est donc désallouée automatiquement
 ```
