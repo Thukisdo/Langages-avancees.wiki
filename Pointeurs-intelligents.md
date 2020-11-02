@@ -10,7 +10,7 @@ std::shared_ptr<int> monPointeur;
 std::unique_ptr<int> monPointeur;
 ```
 
-Les `pointeurs` sont contenus a l'intérieur d'une classe nommé `pointeurs intelligents`  (`smart pointers`). Ces classes sont responsables de la gestion de la mémoire. Autrement dit, elle s'occuperont de faire le `delete` ou `delete[]` a votre place le moment venu, lorsque leur `destructeur` sera appelé. 
+Les `pointeurs` sont contenus a l'intérieur d'une classe nommée `pointeurs intelligents`  (`smart pointers`). Ces classes sont responsables de la gestion de la mémoire. Autrement dit, elle s'occuperont de faire le `delete` ou `delete[]` à votre place le moment venu, lorsque leur `destructeur` sera appelé. 
 
 ## Utilisation
 
