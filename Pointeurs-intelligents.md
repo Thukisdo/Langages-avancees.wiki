@@ -14,7 +14,7 @@ Les `pointeurs` sont contenus a l'intérieur d'une classe nommée `pointeurs int
 
 ## Utilisation
 
-Tout les pointeurs intelligents ont un fonctionnement en commun. Leur fonctionnement spécifique est détaillé plus bas.
+Tous les pointeurs intelligents ont un fonctionnement en commun. Leur fonctionnement spécifique est détaillé plus bas.
 
 Ces pointeurs s'utilise comme en C :
 
